@@ -24,6 +24,42 @@ Compare one stage across two periods. Read a sample of withdrawal reasons and as
 [ ] 3. Pilot a different order
 If a late exercise tests an essential skill, try it earlier on one role. Review interviewer hours, candidate withdrawals and the quality of evidence at debrief before expanding.
 
+Build a hiring funnel in Ashby
+For this example, start in Reports → Report Builder with an existing dashboard called Engineering hiring. To repeat it in your workspace, check your reporting permissions and dashboard access.
+
+1. Open Report Templates
+In Report Builder, click Report Templates in the left sidebar. You can build this funnel from a preset report.
+
+2. Choose a pass-through report
+Under Conversion Rates, select Passthrough Rates With Groupings to see what share of candidates move to the next stage.
+
+3. Remove the Source grouping
+Click the trash icon beside Primary Field to combine referrals and other sources in one funnel.
+
+4. Open the date range
+Started At tracks when candidates entered the process. Click the date range to change it.
+
+5. Choose Last Quarter
+Choose Quarter in the Last row. For an April review, this includes everyone who started in January through March.
+
+6. Add a department filter
+Click Add Field to Match. Use the job’s Department field so you can compare candidates in similar interview plans.
+
+7. Select Engineering
+Set the department to Engineering. This group follows the same interview plan and everyone has finished the process.
+
+8. Save this report
+Only 21 of 72 people advanced from work sample to offer. Click Save Report to add this funnel to a dashboard.
+
+9. Choose a dashboard
+Open Add to Dashboards and select Engineering hiring. The report title is already filled in for this example.
+
+10. Add the report to the dashboard
+Check who has access before sharing results. Click Save Report to open the sample dashboard.
+
+Explore the sample dashboard
+In the Engineering funnel for Jan – Mar, select Work sample. Compare the panel time you could save with the number of additional people who would need to complete the exercise.
+
 Rebuild the example
 Paste this tab-separated table into a spreadsheet. Each row is one closed cohort. Each column counts entries into that stage. No applications skip stages.
 
@@ -46,6 +82,8 @@ How we will check for unintended effects ______________________
 What would justify a wider rollout ____________________________
 
 ASHBY DOCUMENTATION
-Stage history and pass-through rates — https://docs.ashbyhq.com/how-does-editing-interview-plans-impact-passthrough-rate-reports
-Dashboards and filters — https://docs.ashbyhq.com/getting-started-with-analytics
 Report Builder — https://docs.ashbyhq.com/report-builder-and-ai-assisted-report-builder
+Pass-through reports — https://docs.ashbyhq.com/passthrough-report-features-and-faq
+Reporting concepts — https://docs.ashbyhq.com/ashby-analytics-key-reporting-concepts
+Building your first dashboard — https://docs.ashbyhq.com/building-your-first-dashboard
+Stage history and pass-through rates — https://docs.ashbyhq.com/how-does-editing-interview-plans-impact-passthrough-rate-reports

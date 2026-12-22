@@ -17,6 +17,10 @@ Independent community project based on public customer stories. The examples use
 - [monday.com — A three-group rollout plan](https://sinisterace.github.io/community-exchange/solution/change-champions/) Give pilot teams, design partners and local champions a concrete role in adoption.
 - [Accurx — Stalled stage report](https://sinisterace.github.io/community-exchange/solution/stalled-stage-report/) Bring overdue feedback and withdrawals into the same hiring manager discussion.
 
+## Interactive walkthrough
+
+- [Lovable — Build a hiring funnel in Ashby](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/walkthrough/) Lovable moved a coding interview earlier after reviewing pass-through rates. Build a report to see which stage you’d investigate first.
+
 ## Collections
 
 - [Recruiting operations for hypergrowth](https://sinisterace.github.io/community-exchange/collections/hypergrowth/) As more teams open roles, find where your original process is starting to break.
