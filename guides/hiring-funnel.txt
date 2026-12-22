@@ -57,6 +57,8 @@ Open Add to Dashboards and select Engineering hiring. The report title is alread
 10. Add the report to the dashboard
 Check who has access before sharing results. Click Save Report to open the sample dashboard.
 
+In this example, 21 of 72 people pass the work sample, or 29.2%. Sending it to all 94 panel candidates would mean 22 more exercises. Check withdrawals alongside any time saved.
+
 Explore the sample dashboard
 In the Engineering funnel for Jan – Mar, select Work sample. Compare the panel time you could save with the number of additional people who would need to complete the exercise.
 

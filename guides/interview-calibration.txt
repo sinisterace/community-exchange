@@ -3,7 +3,7 @@ Ashby Community Exchange · Independent, unofficial concept
 
 HOW SUPABASE APPROACHED IT
 Ashby One London 2026
-At Ashby One in San Francisco, a member of the Supabase team designed an agent to evaluate bar raiser interviews. The sample review below pairs that idea with a technique Ashby showed in London. Each finding points back to the interviewer’s own words.
+At Ashby One in San Francisco, Supabase designed an agent to evaluate bar raiser interviews. This exercise borrows a technique Ashby showed in London. Each finding points back to the interviewer’s own words.
 Product keynote · Interview calibration
 https://www.ashbyhq.com/ashby-one/2026/london/product-keynote
 
@@ -23,6 +23,41 @@ Use one detailed note and one vague note. Ask for an exact supporting passage an
 
 [ ] 3. Review with the interviewer
 Check the original notes together. Decide whether to clarify the feedback, improve a question or leave the record alone. Keep every hiring decision with the panel.
+
+Build an interview calibration agent in Ashby
+Start in Ashby AI. In your own workspace, check that custom agents are enabled and you have permission to create personal agents. Test with a fictional note before using approved interview material.
+
+1. Open My Agents
+In Ashby AI, select My Agents in the left sidebar. Start with a personal agent so you can test it before sharing anything.
+
+2. Add a personal agent
+Click Add Personal Agent to build a repeatable check for bar raiser feedback.
+
+3. Choose Build manually
+Use your own instructions so the panel can agree on what counts as evidence before the agent runs.
+
+4. Name the agent
+Click Name to fill in “Interview calibration” and a short description. You’ll use this name to call the agent in chat.
+
+5. Add the review instructions
+Click the editor to insert a prompt that asks for an exact quote and a follow-up question. Hiring decisions stay with the panel.
+
+6. Review the prompt
+Check that the agent evaluates the written feedback and avoids scoring the candidate. Select Continue to set the trigger.
+
+7. Keep the mention trigger
+Leave “When the agent is mentioned” on and the schedule off. Click Create Agent to try a review on demand.
+
+8. Try it in Ashby Assistant
+In a new chat, click Use Agent. You can also type @ followed by the name of your agent.
+
+9. Choose Interview calibration
+Select your personal agent to attach its review instructions to the next message.
+
+10. Send a sample note
+Does scheduling a meeting prove someone resolved a conflict? Click the send arrow to check the note.
+
+Scheduling a meeting shows an action. Ask what happened in that meeting before concluding the person resolved the disagreement. The interviewer decides how to use the coaching note.
 
 Sample agent prompt
 Review only the written feedback against the stated competency. Quote the exact evidence. Separate an observed action from the interviewer’s opinion. Describe any missing context and propose one neutral follow-up if needed. If the evidence is clear, explain why. Never score, rank or recommend a decision about a candidate.
@@ -53,5 +88,6 @@ How we will check for unintended effects ______________________
 What would justify a wider rollout ____________________________
 
 ASHBY DOCUMENTATION
+Ashby Agents — https://docs.ashbyhq.com/ashby-agents
 Agent use cases — https://docs.ashbyhq.com/ashby-agents-use-case-library
 Feedback forms and interviews — https://docs.ashbyhq.com/feedback-forms-and-interviews

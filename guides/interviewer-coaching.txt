@@ -23,6 +23,15 @@ Request the exact exchange, the topic left open and a neutral follow-up. Allow �
 [ ] 3. Verify the surrounding dialogue
 Check whether the interviewer returned to that topic later. Keep one anonymized coaching example only if the reviewer agrees.
 
+Guided exercise · Sample scenario
+A candidate says, “We turned the launch around in a week.” The interviewer moves to the next question. What did the panel miss?
+
+1. The rubric asks for an example of personal ownership. The answer describes a team outcome.
+2. Try asking, “What part of the turnaround did you own?” This gives the person room to describe their contribution.
+3. Later in the interview, the person explains that they owned the rollback plan. Include that passage before giving the interviewer feedback.
+
+Coach the timing of the follow-up. The full conversation already contains evidence of ownership.
+
 PILOT NOTES
 One role or team to test ______________________________________
 Owner and review date _________________________________________

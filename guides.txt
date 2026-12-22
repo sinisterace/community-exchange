@@ -1,6 +1,6 @@
 # Ashby Community Exchange
 
-Explore dashboards, AI agents and workflows featured in Ashby customer stories. Try a sample and download a guide for your team.
+Click through Lovable’s hiring funnel and Supabase’s interview calibration agent. Try recruiting exercises from nine customer stories.
 
 Independent community project based on public customer stories. The examples use sample data.
 
@@ -17,9 +17,10 @@ Independent community project based on public customer stories. The examples use
 - [monday.com — A three-group rollout plan](https://sinisterace.github.io/community-exchange/solution/change-champions/) Give pilot teams, design partners and local champions a concrete role in adoption.
 - [Accurx — Stalled stage report](https://sinisterace.github.io/community-exchange/solution/stalled-stage-report/) Bring overdue feedback and withdrawals into the same hiring manager discussion.
 
-## Interactive walkthrough
+## Interactive walkthroughs
 
 - [Lovable — Build a hiring funnel in Ashby](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/walkthrough/) Lovable moved a coding interview earlier after reviewing pass-through rates. Build a report to see which stage you’d investigate first.
+- [Supabase — Build an interview calibration agent in Ashby](https://sinisterace.github.io/community-exchange/solution/interview-calibration/walkthrough/) Supabase designed an agent for bar raiser interviews. Build a personal agent that checks whether the notes support an interviewer’s conclusion.
 
 ## Collections
 
@@ -90,6 +91,8 @@ Open Add to Dashboards and select Engineering hiring. The report title is alread
 10. Add the report to the dashboard
 Check who has access before sharing results. Click Save Report to open the sample dashboard.
 
+In this example, 21 of 72 people pass the work sample, or 29.2%. Sending it to all 94 panel candidates would mean 22 more exercises. Check withdrawals alongside any time saved.
+
 Explore the sample dashboard
 In the Engineering funnel for Jan – Mar, select Work sample. Compare the panel time you could save with the number of additional people who would need to complete the exercise.
 
@@ -128,7 +131,7 @@ Ashby Community Exchange · Independent, unofficial concept
 
 HOW SUPABASE APPROACHED IT
 Ashby One London 2026
-At Ashby One in San Francisco, a member of the Supabase team designed an agent to evaluate bar raiser interviews. The sample review below pairs that idea with a technique Ashby showed in London. Each finding points back to the interviewer’s own words.
+At Ashby One in San Francisco, Supabase designed an agent to evaluate bar raiser interviews. This exercise borrows a technique Ashby showed in London. Each finding points back to the interviewer’s own words.
 Product keynote · Interview calibration
 https://www.ashbyhq.com/ashby-one/2026/london/product-keynote
 
@@ -148,6 +151,41 @@ Use one detailed note and one vague note. Ask for an exact supporting passage an
 
 [ ] 3. Review with the interviewer
 Check the original notes together. Decide whether to clarify the feedback, improve a question or leave the record alone. Keep every hiring decision with the panel.
+
+Build an interview calibration agent in Ashby
+Start in Ashby AI. In your own workspace, check that custom agents are enabled and you have permission to create personal agents. Test with a fictional note before using approved interview material.
+
+1. Open My Agents
+In Ashby AI, select My Agents in the left sidebar. Start with a personal agent so you can test it before sharing anything.
+
+2. Add a personal agent
+Click Add Personal Agent to build a repeatable check for bar raiser feedback.
+
+3. Choose Build manually
+Use your own instructions so the panel can agree on what counts as evidence before the agent runs.
+
+4. Name the agent
+Click Name to fill in “Interview calibration” and a short description. You’ll use this name to call the agent in chat.
+
+5. Add the review instructions
+Click the editor to insert a prompt that asks for an exact quote and a follow-up question. Hiring decisions stay with the panel.
+
+6. Review the prompt
+Check that the agent evaluates the written feedback and avoids scoring the candidate. Select Continue to set the trigger.
+
+7. Keep the mention trigger
+Leave “When the agent is mentioned” on and the schedule off. Click Create Agent to try a review on demand.
+
+8. Try it in Ashby Assistant
+In a new chat, click Use Agent. You can also type @ followed by the name of your agent.
+
+9. Choose Interview calibration
+Select your personal agent to attach its review instructions to the next message.
+
+10. Send a sample note
+Does scheduling a meeting prove someone resolved a conflict? Click the send arrow to check the note.
+
+Scheduling a meeting shows an action. Ask what happened in that meeting before concluding the person resolved the disagreement. The interviewer decides how to use the coaching note.
 
 Sample agent prompt
 Review only the written feedback against the stated competency. Quote the exact evidence. Separate an observed action from the interviewer’s opinion. Describe any missing context and propose one neutral follow-up if needed. If the evidence is clear, explain why. Never score, rank or recommend a decision about a candidate.
@@ -178,6 +216,7 @@ How we will check for unintended effects ______________________
 What would justify a wider rollout ____________________________
 
 ASHBY DOCUMENTATION
+Ashby Agents — https://docs.ashbyhq.com/ashby-agents
 Agent use cases — https://docs.ashbyhq.com/ashby-agents-use-case-library
 Feedback forms and interviews — https://docs.ashbyhq.com/feedback-forms-and-interviews
 
@@ -269,6 +308,15 @@ Compare hires with applicant volume by source for similar roles. Flag small samp
 [ ] 3. Friction · Remove one constraint
 Check interviewer load against target start dates. Try widening one panel and revisit wait time and interview quality at the next review.
 
+Guided exercise · Sample scenario
+The hiring manager has ten minutes for a weekly review. Which part of the funnel needs attention first?
+
+1. The panel stage takes nine days. Booking the interview accounts for seven. The pass-through rate is steady.
+2. Referrals produced two hires from ten applications. The job board produced four from eighty. Neither source explains the wait to get on a panel.
+3. Two interviewers handle every panel, and one is away next week. Check availability with a trained backup before increasing applicant volume.
+
+Pilot an extra panel slot. Compare booking time and the evidence in the next round of feedback.
+
 PILOT NOTES
 One role or team to test ______________________________________
 Owner and review date _________________________________________
@@ -306,6 +354,15 @@ Request the exact exchange, the topic left open and a neutral follow-up. Allow �
 
 [ ] 3. Verify the surrounding dialogue
 Check whether the interviewer returned to that topic later. Keep one anonymized coaching example only if the reviewer agrees.
+
+Guided exercise · Sample scenario
+A candidate says, “We turned the launch around in a week.” The interviewer moves to the next question. What did the panel miss?
+
+1. The rubric asks for an example of personal ownership. The answer describes a team outcome.
+2. Try asking, “What part of the turnaround did you own?” This gives the person room to describe their contribution.
+3. Later in the interview, the person explains that they owned the rollback plan. Include that passage before giving the interviewer feedback.
+
+Coach the timing of the follow-up. The full conversation already contains evidence of ownership.
 
 PILOT NOTES
 One role or team to test ______________________________________
@@ -345,6 +402,15 @@ Look for uneven assignment patterns, interviewer training rounds or differences 
 [ ] 3. Calibrate privately
 Have the panel annotate a fictional response independently. Agree on what earns each rating and review the rubric again after another cycle.
 
+Guided exercise · Sample scenario
+Two interviewers on a values panel passed 14 of 20 and 8 of 20 interviews. What would you check before changing the rubric?
+
+1. Both groups used the same rubric and interview stage. The gap is 30 percentage points.
+2. One interviewer handled most of the senior roles. Compare like-for-like assignments before interpreting the gap.
+3. Give both panelists the same fictional answer and ask each to underline the words that support their assessment.
+
+Agree on one example of adequate evidence. Revisit the gap after the next comparable set of interviews.
+
 PILOT NOTES
 One role or team to test ______________________________________
 Owner and review date _________________________________________
@@ -383,6 +449,15 @@ Record the organization, public evidence, date and reason to check back. Discard
 [ ] 3. Decide whether to reach out
 Have a recruiter check relevance and contact preferences. Write any message from independently verified context.
 
+Guided exercise · Sample scenario
+A recruiter hears about a leadership change at a company the sourcing team follows. Is it time to reach out?
+
+1. An internal note mentions a possible change. Keep it out of outreach while you look for a public announcement.
+2. The company confirms the appointment. Record the announcement date and link, and flag it for the recruiter responsible for the account.
+3. The person the team hoped to contact asked for a pause until next quarter. Keep that preference in place.
+
+Set a reminder for the agreed date. Check role relevance again before writing.
+
 PILOT NOTES
 One role or team to test ______________________________________
 Owner and review date _________________________________________
@@ -419,6 +494,15 @@ Compare calendar availability with the real panel roster. Ask the coordinator wh
 
 [ ] 3. Clarify decision rights
 Invite everyone who can block a decision to intake. Agree on criteria and document who makes the final call.
+
+Guided exercise · Sample scenario
+A sales hire waited twelve days between the panel and the final decision. Where did the time go?
+
+1. The panel completed feedback in two days. Another ten days passed before a decision appeared.
+2. The calendars showed open slots and no more interviews were booked. A late request to reconsider the role level had stopped the decision.
+3. The hiring manager and the final approver had different expectations for the role. Bring both into intake and agree on scope.
+
+For the next role, record who can change the hiring criteria and track the time from completed feedback to a decision.
 
 PILOT NOTES
 One role or team to test ______________________________________
@@ -458,6 +542,15 @@ Ask local operators to open a sample job and walk through its interview plan. Ca
 [ ] 3. Support champions
 Assign a local contact and escalation route. Brief champions before changes and bring recurring questions into training.
 
+Guided exercise · Sample scenario
+A shared interview plan works at headquarters. A team in a new region needs an extra approval. Who handles each part of the rollout?
+
+1. A small pilot group maps the common handoff and tests whether a manager can approve a sample role unaided.
+2. Local design partners try the same handoff. They identify which roles need the extra approval and who can provide it.
+3. A local champion demonstrates both paths and records questions that still require central help.
+
+Before expanding, ask another manager to complete the exception path without help.
+
 PILOT NOTES
 One role or team to test ______________________________________
 Owner and review date _________________________________________
@@ -495,6 +588,15 @@ Review overdue scorecards and withdrawal timing side by side. Read the reasons b
 
 [ ] 3. Ask for one commitment
 Agree on a backup reviewer or protected debrief time. Name an owner and check the same measures next week.
+
+Guided exercise · Sample scenario
+A hiring manager wants to know whether waiting for feedback is costing the team candidates. What can you establish?
+
+1. For the same role and stage, the median wait rose from three days to six.
+2. Four scorecards were late and two people withdrew. Only one withdrawal happened after a deadline passed. Timing alone cannot establish the reason.
+3. Reserve a short debrief after the panel and assign a backup reviewer. Review the same stage next week.
+
+Track deadlines and withdrawal reasons separately. Check whether the wait falls after the debrief change.
 
 PILOT NOTES
 One role or team to test ______________________________________

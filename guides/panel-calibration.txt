@@ -23,6 +23,15 @@ Look for uneven assignment patterns, interviewer training rounds or differences 
 [ ] 3. Calibrate privately
 Have the panel annotate a fictional response independently. Agree on what earns each rating and review the rubric again after another cycle.
 
+Guided exercise · Sample scenario
+Two interviewers on a values panel passed 14 of 20 and 8 of 20 interviews. What would you check before changing the rubric?
+
+1. Both groups used the same rubric and interview stage. The gap is 30 percentage points.
+2. One interviewer handled most of the senior roles. Compare like-for-like assignments before interpreting the gap.
+3. Give both panelists the same fictional answer and ask each to underline the words that support their assessment.
+
+Agree on one example of adequate evidence. Revisit the gap after the next comparable set of interviews.
+
 PILOT NOTES
 One role or team to test ______________________________________
 Owner and review date _________________________________________

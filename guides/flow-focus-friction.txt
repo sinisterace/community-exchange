@@ -23,6 +23,15 @@ Compare hires with applicant volume by source for similar roles. Flag small samp
 [ ] 3. Friction · Remove one constraint
 Check interviewer load against target start dates. Try widening one panel and revisit wait time and interview quality at the next review.
 
+Guided exercise · Sample scenario
+The hiring manager has ten minutes for a weekly review. Which part of the funnel needs attention first?
+
+1. The panel stage takes nine days. Booking the interview accounts for seven. The pass-through rate is steady.
+2. Referrals produced two hires from ten applications. The job board produced four from eighty. Neither source explains the wait to get on a panel.
+3. Two interviewers handle every panel, and one is away next week. Check availability with a trained backup before increasing applicant volume.
+
+Pilot an extra panel slot. Compare booking time and the evidence in the next round of feedback.
+
 PILOT NOTES
 One role or team to test ______________________________________
 Owner and review date _________________________________________

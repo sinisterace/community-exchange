@@ -1,6 +1,6 @@
 # Ashby Community Exchange
 
-Explore dashboards, AI agents and workflows featured in Ashby customer stories. Try a sample and download a guide for your team.
+Click through Lovable’s hiring funnel and Supabase’s interview calibration agent. Try recruiting exercises from nine customer stories.
 
 Independent community project based on public customer stories. The examples use sample data.
 
@@ -17,9 +17,10 @@ Independent community project based on public customer stories. The examples use
 - [monday.com — A three-group rollout plan](https://sinisterace.github.io/community-exchange/solution/change-champions/) Give pilot teams, design partners and local champions a concrete role in adoption.
 - [Accurx — Stalled stage report](https://sinisterace.github.io/community-exchange/solution/stalled-stage-report/) Bring overdue feedback and withdrawals into the same hiring manager discussion.
 
-## Interactive walkthrough
+## Interactive walkthroughs
 
 - [Lovable — Build a hiring funnel in Ashby](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/walkthrough/) Lovable moved a coding interview earlier after reviewing pass-through rates. Build a report to see which stage you’d investigate first.
+- [Supabase — Build an interview calibration agent in Ashby](https://sinisterace.github.io/community-exchange/solution/interview-calibration/walkthrough/) Supabase designed an agent for bar raiser interviews. Build a personal agent that checks whether the notes support an interviewer’s conclusion.
 
 ## Collections
 

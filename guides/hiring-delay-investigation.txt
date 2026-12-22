@@ -23,6 +23,15 @@ Compare calendar availability with the real panel roster. Ask the coordinator wh
 [ ] 3. Clarify decision rights
 Invite everyone who can block a decision to intake. Agree on criteria and document who makes the final call.
 
+Guided exercise · Sample scenario
+A sales hire waited twelve days between the panel and the final decision. Where did the time go?
+
+1. The panel completed feedback in two days. Another ten days passed before a decision appeared.
+2. The calendars showed open slots and no more interviews were booked. A late request to reconsider the role level had stopped the decision.
+3. The hiring manager and the final approver had different expectations for the role. Bring both into intake and agree on scope.
+
+For the next role, record who can change the hiring criteria and track the time from completed feedback to a decision.
+
 PILOT NOTES
 One role or team to test ______________________________________
 Owner and review date _________________________________________
