@@ -1,10 +1,12 @@
 # Ashby Community Exchange
 
-Click through Lovable’s hiring funnel and Supabase’s interview calibration agent. Try recruiting exercises from nine customer stories.
+Find hiring bottlenecks with Lovable, improve feedback with Supabase or scale across markets with Legora. Try three interactive walkthroughs and explore ten customer guides.
 
 Independent community project based on public customer stories. The examples use sample data.
 
 ## Customer guides
+
+[Browse all guides](https://sinisterace.github.io/community-exchange/guides/)
 
 - [Lovable — Hiring funnel dashboard](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/) Lovable moved a coding interview earlier. What would that change in your funnel?
 - [Supabase — Interview calibration agent](https://sinisterace.github.io/community-exchange/solution/interview-calibration/) Compare three interview notes and spot which judgments need more evidence.
@@ -21,6 +23,7 @@ Independent community project based on public customer stories. The examples use
 
 - [Lovable — Build a hiring funnel in Ashby](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/walkthrough/) Lovable moved a coding interview earlier after reviewing pass-through rates. Build a report to see which stage you’d investigate first.
 - [Supabase — Build an interview calibration agent in Ashby](https://sinisterace.github.io/community-exchange/solution/interview-calibration/walkthrough/) Supabase designed an agent for bar raiser interviews. Build a personal agent that checks whether the notes support an interviewer’s conclusion.
+- [Legora — Set up a job in a new market with Ashby](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/walkthrough/) Legora standardized recurring roles across markets. Create a sample Frontend Engineer job for Singapore and keep the interview stages consistent.
 
 ## Collections
 

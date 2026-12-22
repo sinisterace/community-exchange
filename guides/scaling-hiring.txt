@@ -24,6 +24,41 @@ Pair a recruiter with a local hiring manager. Walk through a new opening using t
 [ ] 3. Check the handoff
 Ask a second team to repeat the process without help. Confirm access, compare stage definitions and assign a review date before extending the template.
 
+Set up a job in a new market with Ashby
+Start in Jobs → Jobs with an active job template, a location and a shared interview plan. This example uses a Frontend Engineer template with a team and no preset location. Check your permissions before making changes in your workspace.
+
+1. Create a job
+On the Jobs page, click Create Job. You’ll set up a recurring engineering role for a new market.
+
+2. Start from a template
+Open Templates. A shared starting point keeps teams from copying an old job with outdated settings.
+
+3. Choose Frontend Engineer
+Select the active Frontend Engineer template. In this example, the title and team carry over and the location stays blank.
+
+4. Set the local office
+Open Location on this job. A change here leaves the shared template available for other markets.
+
+5. Select Singapore
+Choose Singapore for this opening. Keep the Engineering team and job title consistent across offices.
+
+6. Check the job details
+Confirm the title, Engineering team and Singapore location. Click Continue to review the interview stages.
+
+7. Use the shared engineering plan
+Choose Engineering Interview Plan. Its technical stages give teams a common way to compare how candidates progress.
+
+8. Confirm the interview stages
+Check that the technical quiz comes before the onsite. Click Continue to review the hiring team.
+
+9. Check the hiring team
+Review the sample hiring manager and recruiter roles. Check access permissions separately, then click Continue.
+
+10. Review the draft
+Click Go to Job. Leave the job in draft until the local team has checked the posting and interview logistics.
+
+Keep stage definitions and assessment criteria consistent across offices. Check local posting requirements, interview logistics and access separately before opening the job.
+
 More openings
 Recruiters keep copying different versions of the same job.
 - Choose a baseline / Recruiting operations — Compare recent openings and select the common stages for one job family.
@@ -54,5 +89,6 @@ What would justify a wider rollout ____________________________
 
 ASHBY DOCUMENTATION
 Job templates — https://docs.ashbyhq.com/job-templates
+Creating and opening jobs — https://docs.ashbyhq.com/creating-and-opening-jobs
 Interview plans and scheduling — https://docs.ashbyhq.com/interviews-and-scheduling
 Dashboards and filters — https://docs.ashbyhq.com/getting-started-with-analytics
