@@ -1,6 +1,6 @@
 # Ashby Community Exchange
 
-Explore ten interactive walkthroughs of how recruiting teams use Ashby to build reports, set up interviews and source candidates.
+See why Lovable moved a coding interview earlier, or build an interview feedback agent like Supabase’s.
 
 ## Customer guides
 
@@ -21,25 +21,25 @@ Explore ten interactive walkthroughs of how recruiting teams use Ashby to build 
 
 ### Find hiring delays
 
-- [Lovable — Hiring funnel dashboard](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/walkthrough/) Lovable moved a coding interview earlier after reviewing pass-through rates. Build a report to see which stage you’d investigate first.
-- [Camunda — Scheduling delays](https://sinisterace.github.io/community-exchange/solution/hiring-delay-investigation/walkthrough/) Camunda investigated slow sales hiring. Separate the wait to book, the wait to meet and the wait for a decision.
-- [Accurx — Overdue feedback](https://sinisterace.github.io/community-exchange/solution/stalled-stage-report/walkthrough/) Accurx took delays to leadership. Check outstanding scorecards against deadlines and recorded withdrawal reasons.
+- [Lovable — Hiring funnel dashboard](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/walkthrough/) See where candidates drop out. Lovable moved a coding interview earlier after reviewing pass-through rates. Build a report to see which stage you’d investigate first.
+- [Camunda — Scheduling delays](https://sinisterace.github.io/community-exchange/solution/hiring-delay-investigation/walkthrough/) Pinpoint scheduling delays. Camunda investigated slow sales hiring. Separate the wait to book, the wait to meet and the wait for a decision.
+- [Accurx — Overdue feedback](https://sinisterace.github.io/community-exchange/solution/stalled-stage-report/walkthrough/) Catch overdue feedback. Accurx took delays to leadership. Check outstanding scorecards against deadlines and recorded withdrawal reasons.
 
 ### Improve interviews
 
-- [Supabase — Interview calibration agent](https://sinisterace.github.io/community-exchange/solution/interview-calibration/walkthrough/) Supabase designed an agent for bar raiser interviews. Build a personal agent that checks whether the notes support an interviewer’s conclusion.
-- [SEON — Missed follow-up questions](https://sinisterace.github.io/community-exchange/solution/interviewer-coaching/walkthrough/) SEON reviews interview transcripts for missed questions. Build a coach that checks later answers before giving advice.
-- [Accurx — Panel ratings](https://sinisterace.github.io/community-exchange/solution/panel-calibration/walkthrough/) Accurx used a gap in pass rates to open a discussion. Check how stage, sample size and assignment mix affect the comparison.
+- [Supabase — Interview calibration agent](https://sinisterace.github.io/community-exchange/solution/interview-calibration/walkthrough/) Flag ratings that lack evidence. Supabase designed an agent for bar raiser interviews. Build a personal agent that checks whether the notes support an interviewer’s conclusion.
+- [SEON — Missed follow-up questions](https://sinisterace.github.io/community-exchange/solution/interviewer-coaching/walkthrough/) Spot missed follow-up questions. SEON reviews interview transcripts for missed questions. Build a coach that checks later answers before giving advice.
+- [Accurx — Panel ratings](https://sinisterace.github.io/community-exchange/solution/panel-calibration/walkthrough/) Compare interviewers’ ratings. Accurx used a gap in pass rates to open a discussion. Check how stage, sample size and assignment mix affect the comparison.
 
 ### Scale your hiring
 
-- [Legora — Global job templates](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/walkthrough/) Legora standardized recurring roles across markets. Set up a Frontend Engineer job for Singapore and keep the interview stages consistent.
-- [monday.com — Shared interview plans](https://sinisterace.github.io/community-exchange/solution/change-champions/walkthrough/) monday.com tested changes with local teams. Find a stage that needs a decision before the team switches plans.
+- [Legora — Global job templates](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/walkthrough/) Open a role in a new country. Legora standardized recurring roles across markets. Set up a Frontend Engineer job for Singapore and keep the interview stages consistent.
+- [monday.com — Shared interview plans](https://sinisterace.github.io/community-exchange/solution/change-champions/walkthrough/) Standardize interview stages. monday.com tested changes with local teams. Find a stage that needs a decision before the team switches plans.
 
 ### Focus your sourcing
 
-- [Attio — Outreach timing](https://sinisterace.github.io/community-exchange/solution/outreach-signals/walkthrough/) Attio used a company change to revisit outreach. Test an agent that flags a signal and respects a pause in contact.
-- [Kit — Sourcing channel quality](https://sinisterace.github.io/community-exchange/solution/flow-focus-friction/walkthrough/) Kit ran a weekly dashboard review. Check which sources deliver qualified applicants and whether the panel can keep up.
+- [Attio — Outreach timing](https://sinisterace.github.io/community-exchange/solution/outreach-signals/walkthrough/) Decide when to reach out again. Attio used a company change to revisit outreach. Test an agent that flags a signal and respects a pause in contact.
+- [Kit — Sourcing channel quality](https://sinisterace.github.io/community-exchange/solution/flow-focus-friction/walkthrough/) Compare candidate sources. Kit ran a weekly dashboard review. Check which sources deliver qualified applicants and whether the panel can keep up.
 
 
 ## Collections
@@ -380,8 +380,8 @@ In Interviews & Feedback, compare the two nine-hour rows. Seven culture intervie
 Choose one experiment for the coming week. Track booking time and feedback quality together.
 
 Try a decision
-Seven of nine days at panel are spent booking. One of two interviewers is away next week. Where would you start?
-1. Increase inbound volume
+Referrals convert well, but booking a panel takes seven days. One of two interviewers is away next week. What should you do first?
+1. Ask for more referrals
 2. Arrange a trained backup
 
 Suggested next step — Arrange a trained backup
