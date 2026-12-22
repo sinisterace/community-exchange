@@ -23,6 +23,51 @@ Record the organization, public evidence, date and reason to check back. Discard
 [ ] 3. Decide whether to reach out
 Have a recruiter check relevance and contact preferences. Write any message from independently verified context.
 
+Review an outreach signal
+Start in Ashby AI with permission to create a personal agent. Use the sample text below to test the instructions. This walkthrough runs locally.
+
+1. Open My Agents
+In Ashby AI, choose My Agents. Create a personal agent that flags changes for a recruiter to verify.
+
+2. Start a sourcing review
+Select Add Personal Agent. The agent will sort evidence for review and leave outreach to the recruiter.
+
+3. Describe the signal
+Click the description field to ask for a check on company news, public evidence and any request to pause contact.
+
+4. Generate a draft
+Choose Generate draft. Check the suggested instructions carefully before using them with any notes.
+
+5. Review the instructions
+Check that the example requires evidence, respects a contact pause and never sends a message. Choose Continue.
+
+6. Keep the recruiter in control
+Leave the schedule off and keep the mention trigger. Select Create Agent to try a single signal.
+
+7. Start a review
+In a new chat, choose Use Agent. The next example is a company announcement with a contact restriction.
+
+8. Select Outreach signals
+Select Outreach signals to attach the review instructions to the chat.
+
+9. Test the contact pause
+Click send to inspect the sample. Does a leadership change override a request to wait?
+
+Verify the event publicly and check the contact preference. A reminder to review a signal does not authorize outreach.
+
+Sample instructions
+Extract a company event and identify what still needs verification. Separate public evidence from private comments. Check any contact pause. Suggest a date to review the signal. Never draft or send outreach.
+Should this change prompt a review?
+“The company announced a new lead. Contact is on hold until next quarter.”
+
+Try a decision
+The company confirmed a leadership change. The contact asked for a pause until next quarter. What should the recruiter do?
+1. Set a reminder for next quarter
+2. Send a message about the announcement
+
+Suggested next step — Set a reminder for next quarter
+The news gives a reason to review the account. Recheck the role and contact preference when the pause ends.
+
 Guided exercise · Sample scenario
 A recruiter hears about a leadership change at a company the sourcing team follows. Is it time to reach out?
 
@@ -40,4 +85,5 @@ How we will check for unintended effects ______________________
 What would justify a wider rollout ____________________________
 
 ASHBY DOCUMENTATION
+Ashby Agents — https://docs.ashbyhq.com/ashby-agents
 Agent use cases — https://docs.ashbyhq.com/ashby-agents-use-case-library

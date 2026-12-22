@@ -23,6 +23,40 @@ Look for uneven assignment patterns, interviewer training rounds or differences 
 [ ] 3. Calibrate privately
 Have the panel annotate a fictional response independently. Agree on what earns each rating and review the rubric again after another cycle.
 
+Compare interview ratings fairly
+Use the public report examples to learn what to inspect. Each chart has its own sample data. In your workspace, match the role, stage and dates before comparing reports. Keep individual comparisons private.
+
+1. Open interview feedback
+Choose Interviews & Feedback on a job. Start with a single interview type so a change in the mix of interviews cannot explain the whole gap.
+
+2. Separate interview types
+Inspect System Design in Feedback Calibration by Interview. Its ratings differ from Technical Screen. Comparing those two interviews alone tells you little about a panelist.
+
+3. Check how much evidence you have
+On the Interview Dashboard, find the 29 onsite forms. That is the stage total. Check how many comparable forms each panelist completed.
+
+4. Read the stage distribution
+Select Onsite to see how ratings spread across the scale. These are feedback ratings. Actual pass rates require stage outcomes and counts.
+
+5. Read percentages by interviewer
+In the advanced distribution report, inspect the heat map. Each column represents an interviewer. Check the number of observations behind each percentage.
+
+6. Compare the rating patterns
+This column concentrates ratings at four. Check the jobs and levels assigned to this interviewer before interpreting the difference.
+
+7. Bring an example to the panel
+Here, all the ratings in the Hired column are threes. A hiring outcome alone cannot tell you which rating was justified. Try a private calibration discussion.
+
+Compare similar interviews and read the underlying evidence together. A distribution of ratings is different from a rate of advancement.
+
+Try a decision
+One panelist passed 14 of 20 interviews and another passed 8 of 20. Most senior roles went to one panelist. What comes first?
+1. Compare similar jobs and levels
+2. Set a single pass-rate target
+
+Suggested next step — Compare similar jobs and levels
+A 30-point gap deserves investigation. Different assignments can change the rate even when interviewers apply the same rubric.
+
 Guided exercise · Sample scenario
 Two interviewers on a values panel passed 14 of 20 and 8 of 20 interviews. What would you check before changing the rubric?
 
@@ -40,5 +74,8 @@ How we will check for unintended effects ______________________
 What would justify a wider rollout ____________________________
 
 ASHBY DOCUMENTATION
+Job dashboard — https://docs.ashbyhq.com/job-dashboard
+Core dashboards — https://docs.ashbyhq.com/core-dashboards
+Advanced reports — https://docs.ashbyhq.com/report-catalog-advanced
 Report Builder — https://docs.ashbyhq.com/report-builder-and-ai-assisted-report-builder
 Feedback forms and interviews — https://docs.ashbyhq.com/feedback-forms-and-interviews

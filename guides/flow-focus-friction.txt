@@ -23,6 +23,37 @@ Compare hires with applicant volume by source for similar roles. Flag small samp
 [ ] 3. Friction · Remove one constraint
 Check interviewer load against target start dates. Try widening one panel and revisit wait time and interview quality at the next review.
 
+Choose where to spend recruiting time
+Use the public report examples to learn what to inspect. Each chart has its own sample data. In your workspace, match the role, stage and dates before comparing reports.
+
+1. Check where applicants come from
+Open Source Details on the job dashboard. Kit’s weekly review asks which channels deserve more recruiting time.
+
+2. Check the missing data
+Select Unspecified. Nearly half of these qualified candidates have no source type. Check attribution before giving one channel more budget.
+
+3. Pick a source to investigate
+Ten qualified candidates were sourced. Check individual sources in the pass-through report. A count alone can mislead.
+
+4. Look beyond volume
+Read the Chrome Extension row. Compare how many people reached each stage and how many advanced. A high percentage from a small group is fragile.
+
+5. Find the wait
+On the Summary tab, inspect the panel segment. A 12-day median raises a different question. Would more candidates just add to the queue?
+
+6. Check interview capacity
+In Interviews & Feedback, compare the two nine-hour rows. Seven culture interviews used as much interviewer time as ten recruiter screens. Try a weekly review.
+
+Choose one experiment for the coming week. Track booking time and feedback quality together.
+
+Try a decision
+Seven of nine days at panel are spent booking. One of two interviewers is away next week. Where would you start?
+1. Increase inbound volume
+2. Arrange a trained backup
+
+Suggested next step — Arrange a trained backup
+Adding applicants could lengthen the queue. A backup tests whether panel capacity is the constraint.
+
 Guided exercise · Sample scenario
 The hiring manager has ten minutes for a weekly review. Which part of the funnel needs attention first?
 
@@ -40,5 +71,6 @@ How we will check for unintended effects ______________________
 What would justify a wider rollout ____________________________
 
 ASHBY DOCUMENTATION
+Job dashboard — https://docs.ashbyhq.com/job-dashboard
 Dashboards and filters — https://docs.ashbyhq.com/getting-started-with-analytics
 Report Builder — https://docs.ashbyhq.com/report-builder-and-ai-assisted-report-builder

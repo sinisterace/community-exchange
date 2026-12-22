@@ -23,6 +23,37 @@ Compare calendar availability with the real panel roster. Ask the coordinator wh
 [ ] 3. Clarify decision rights
 Invite everyone who can block a decision to intake. Agree on criteria and document who makes the final call.
 
+Trace a hiring delay through scheduling
+Use the public report examples to learn what to inspect. Each chart has its own sample data. In your workspace, match the role, stage and dates before comparing reports. This exercise uses advanced scheduling reports.
+
+1. Start with a weekly view
+In Scheduling Turnaround Times, check the weekly grouping. This report measures the wait from entering a stage to booking an interview.
+
+2. Locate the spike
+Select the week of 4 August. The average time to book reached 12.6 days. Was the interview itself far in the future?
+
+3. Separate booking from availability
+In Scheduling Lead Times, the initial appointment was only 0.8 days after booking that week. Confirm the population before comparing the two averages.
+
+4. Look for calendar changes
+Check Rescheduling Impact for the same week. The chart shows zero days here. Check individual schedules before ruling out calendar changes.
+
+5. Check the full interval
+Total Scheduling Duration runs from stage entry to the interview itself. The week shows 12.4 days. These weekly averages can cover different interviews, so avoid adding them.
+
+6. Find what the chart leaves out
+Even this longer interval ends at the interview. A decision can stall afterwards. Try reconstructing one sales hire from the panel to the final call.
+
+Rebuild one timeline before proposing a fix. If the delay follows feedback, establish who can make the decision.
+
+Try a decision
+Feedback took two days, then the decision took ten more. Calendars had space. What would you check first?
+1. Who can approve the role level?
+2. Can the team add more interview slots?
+
+Suggested next step — Who can approve the role level?
+The delay came after the panel. Check whether an approver reopened the role criteria.
+
 Guided exercise · Sample scenario
 A sales hire waited twelve days between the panel and the final decision. Where did the time go?
 
@@ -40,5 +71,6 @@ How we will check for unintended effects ______________________
 What would justify a wider rollout ____________________________
 
 ASHBY DOCUMENTATION
+Scheduling metrics — https://docs.ashbyhq.com/advanced-scheduling-metrics
 Interview plans and scheduling — https://docs.ashbyhq.com/interviews-and-scheduling
 Stage history and pass-through rates — https://docs.ashbyhq.com/how-does-editing-interview-plans-impact-passthrough-rate-reports

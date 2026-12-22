@@ -23,6 +23,54 @@ Request the exact exchange, the topic left open and a neutral follow-up. Allow �
 [ ] 3. Verify the surrounding dialogue
 Check whether the interviewer returned to that topic later. Keep one anonymized coaching example only if the reviewer agrees.
 
+Review missed interview follow-ups
+Start in Ashby AI with permission to create a personal agent. Use the sample text below to test the instructions. This walkthrough runs locally.
+
+1. Open your personal agents
+Choose My Agents in Ashby AI. This exercise reviews the interviewer’s follow-up on a sample exchange.
+
+2. Create a private coach
+Select Add Personal Agent. Start with an example the interviewer can review privately.
+
+3. Define the review yourself
+Choose Build manually. Keep the task narrow enough to check against one competency.
+
+4. Name the coach
+Select Name to fill in Follow-up coach. The description tells the reviewer to check the whole exchange.
+
+5. Ask for the missed question
+Click Instructions to ask for a quote, a neutral follow-up and any later answer that changes the interpretation.
+
+6. Check the limits
+Confirm that the prompt focuses on the interviewer’s technique and allows for missing context. Continue to the trigger settings.
+
+7. Run only when asked
+Keep the mention trigger and create the sample agent. The reviewer chooses each exchange to check.
+
+8. Start a coaching review
+Choose Use Agent in a new chat. Start with a short exchange about ownership.
+
+9. Choose the follow-up coach
+Select Follow-up coach. Look for the difference between the team’s result and the speaker’s own contribution.
+
+10. Check the later answer
+Click send to review both lines together. Decide whether the interviewer missed the evidence or just found it later.
+
+Read the full exchange before sharing a coaching note. Focus on the interviewer’s question and leave the hiring decision to the panel.
+
+Sample instructions
+Review the exchange for evidence of personal ownership. Quote the missed opportunity and suggest one neutral follow-up. Check later answers before coaching the interviewer. Say when context is missing. Do not score anyone.
+Where could the interviewer have probed for ownership?
+“We turned the launch around in a week.” Later, “I owned the rollback plan.”
+
+Try a decision
+The first answer said “we.” Later, the speaker said “I owned the rollback plan.” Which coaching note fits?
+1. The interview never uncovered personal ownership
+2. Ask about ownership sooner next time
+
+Suggested next step — Ask about ownership sooner next time
+The later answer supplies the evidence. A useful earlier question would be “What part of the turnaround did you own?”
+
 Guided exercise · Sample scenario
 A candidate says, “We turned the launch around in a week.” The interviewer moves to the next question. What did the panel miss?
 
@@ -40,5 +88,6 @@ How we will check for unintended effects ______________________
 What would justify a wider rollout ____________________________
 
 ASHBY DOCUMENTATION
+Ashby Agents — https://docs.ashbyhq.com/ashby-agents
 Agent use cases — https://docs.ashbyhq.com/ashby-agents-use-case-library
 Feedback forms and interviews — https://docs.ashbyhq.com/feedback-forms-and-interviews

@@ -23,6 +23,37 @@ Ask local operators to open a sample job and walk through its interview plan. Ca
 [ ] 3. Support champions
 Assign a local contact and escalation route. Brief champions before changes and bring recurring questions into training.
 
+Pilot a shared interview plan
+Start with a pilot job using a custom interview plan and a published shared plan. Review stage history and permissions before changing a real job. This exercise stops before applying a change.
+
+1. Start with a pilot job
+For this pilot, a product management job has its own plan. Choose Switch to Shared Plan to see how the existing stages would carry over.
+
+2. Review the proposed plan
+Check that Standard Interview Plan is selected. Have the pilot recruiter compare the existing stages with the proposed ones before committing.
+
+3. Trace an automatic match
+Follow Application Review across the mapping. Stages with the same name are matched automatically. Confirm the two teams mean the same thing.
+
+4. Give a local partner the hard case
+Inspect Technical Quiz. It has no automatic match. Ask the local team where it belongs and how to preserve the history before switching.
+
+5. Pause before mapping
+CEO Intro and Onsite 1 may describe different assessments. Flag the exception for review. Leave the plan unchanged until there is an agreed match.
+
+6. Teach champions the scope of a change
+On a job already using a shared plan, More offers a job-specific copy. Compare this with editing every job using the shared plan. Test both paths before rollout.
+
+Pilot the common stages, ask a design partner to test an exception and give local champions an escalation route.
+
+Try a decision
+A regional team needs an extra approval. Who should test the exception before the wider rollout?
+1. Ask local design partners to test it on a pilot job
+2. Edit the shared plan for every team
+
+Suggested next step — Ask local design partners to test it on a pilot job
+A local pilot can reveal whether the exception needs a separate path. Champions can then show managers when to use it.
+
 Guided exercise · Sample scenario
 A shared interview plan works at headquarters. A team in a new region needs an extra approval. Who handles each part of the rollout?
 
@@ -40,5 +71,6 @@ How we will check for unintended effects ______________________
 What would justify a wider rollout ____________________________
 
 ASHBY DOCUMENTATION
+Shared interview plans — https://docs.ashbyhq.com/interview-plans
 Job templates — https://docs.ashbyhq.com/job-templates
 Interview plans and scheduling — https://docs.ashbyhq.com/interviews-and-scheduling
