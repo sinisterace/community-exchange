@@ -1,0 +1,57 @@
+INTERVIEW CALIBRATION AGENT
+Ashby Community Exchange · Independent, unofficial concept
+
+HOW SUPABASE APPROACHED IT
+Ashby One London 2026
+At Ashby One in San Francisco, a member of the Supabase team designed an agent to evaluate bar raiser interviews. The sample review below pairs that idea with a technique Ashby showed in London. Each finding points back to the interviewer’s own words.
+Product keynote · Interview calibration
+https://www.ashbyhq.com/ashby-one/2026/london/product-keynote
+
+TRY IT WITH YOUR TEAM
+Use the sample interviews to test the prompt.
+
+A strong recommendation can hide a gap in the interview notes. How can a panel tell which conclusions the conversation actually supports?
+
+Ashby features · Custom agents, Feedback forms, Interview notes
+Before starting — An agreed competency, approved interview records and a human reviewer. Test on invented examples first and confirm your recording and access policies.
+
+[ ] 1. Define evidence for one competency
+With the panel, write down one observable behavior and one example that falls short of documenting it. Agree on the difference between missing evidence and poor performance.
+
+[ ] 2. Test the instruction
+Use one detailed note and one vague note. Ask for an exact supporting passage and a question for the interviewer. Discard findings that invent evidence.
+
+[ ] 3. Review with the interviewer
+Check the original notes together. Decide whether to clarify the feedback, improve a question or leave the record alone. Keep every hiring decision with the panel.
+
+Sample agent prompt
+Review only the written feedback against the stated competency. Quote the exact evidence. Separate an observed action from the interviewer’s opinion. Describe any missing context and propose one neutral follow-up if needed. If the evidence is clear, explain why. Never score, rank or recommend a decision about a candidate.
+
+Ownership
+Example note — Excellent ownership. I would trust them with a complicated release.
+Analysis — The note gives a judgment and a prediction. Neither describes what the person did during a release.
+Coaching note — Which decision did they own, and what changed as a result?
+My review (keep, revise or set aside) __________________________
+
+Resolving conflict
+Example note — They scheduled a meeting with both leads. Great at bringing people to agreement.
+Analysis — Arranging the meeting is observable. The note does not say how the disagreement was handled or what the leads decided.
+Coaching note — What did they do in the meeting, and where did the leads land?
+My review (keep, revise or set aside) __________________________
+
+Prioritization
+Example note — They paused a reporting redesign to fix a broken checkout. This restored purchasing before the weekend. Good example of prioritization under pressure.
+Analysis — The note identifies a deferred task, the higher-priority task and the resulting restoration of purchasing. That supports discussion of prioritization.
+Coaching note — Keep the action and outcome together in the debrief. No clarification needed for this example.
+My review (keep, revise or set aside) __________________________
+
+PILOT NOTES
+One role or team to test ______________________________________
+Owner and review date _________________________________________
+Current baseline ______________________________________________
+How we will check for unintended effects ______________________
+What would justify a wider rollout ____________________________
+
+ASHBY DOCUMENTATION
+Agent use cases — https://docs.ashbyhq.com/ashby-agents-use-case-library
+Feedback forms and interviews — https://docs.ashbyhq.com/feedback-forms-and-interviews

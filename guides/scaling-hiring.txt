@@ -1,0 +1,58 @@
+HIRING WORKFLOWS FOR HYPERGROWTH
+Ashby Community Exchange · Independent, unofficial concept
+
+HOW LEGORA APPROACHED IT
+Ashby customer story
+As Legora grew, teams set up similar jobs differently. That made hiring data hard to compare. The talent team started standardizing templates for roles it hires for often, including sales and engineering, and used access roles to manage who could see each job.
+How Legora rebuilt its hiring processes
+https://www.ashbyhq.com/customers/legora
+
+TRY IT WITH YOUR TEAM
+Choose the example workflow closest to your situation.
+
+When teams copy old jobs to move quickly, the same role can acquire different stages in each market. How do you regain a usable baseline while hiring continues?
+
+Ashby features · Job templates, Interview plans, Access roles
+Before starting — A current template inventory, an owner for each job family and someone who can confirm local requirements and permission changes.
+
+[ ] 1. Audit one recurring role
+Compare two recent openings. Mark the fields that must mean the same thing for reporting and the details that legitimately vary by market.
+
+[ ] 2. Test a shared baseline
+Pair a recruiter with a local hiring manager. Walk through a new opening using the shared plan. Record every exception and the owner who can approve it.
+
+[ ] 3. Check the handoff
+Ask a second team to repeat the process without help. Confirm access, compare stage definitions and assign a review date before extending the template.
+
+More openings
+Recruiters keep copying different versions of the same job.
+- Choose a baseline / Recruiting operations — Compare recent openings and select the common stages for one job family.
+- Run a test opening / Recruiter — Create a draft from the shared template and flag every manual change.
+- Review differences / Hiring manager — Confirm that the draft tests the right skills and retire redundant variants after approval.
+Check — Compare two new jobs. Can the team explain each difference and still compare pass-through by stage?
+
+New departments
+Different managers expect different people to own hiring decisions.
+- Agree on the decision / Department lead — Assign the person accountable for the final call and a backup for absences.
+- Map responsibilities / Recruiting operations — Pair each interview with a competency and check which roles need access.
+- Practice the debrief / Hiring manager — Walk a fictional scorecard through the panel and confirm who resolves disagreement.
+Check — Ask two interviewers independently who owns a delayed decision. Do their answers match?
+
+New markets
+The same role now needs local changes without losing a common reporting baseline.
+- Protect shared stages / Global recruiting lead — Agree on the stage definitions and assessment criteria shared across markets.
+- Record exceptions / Local recruiter — Check language, posting requirements and interview logistics with local partners. Document deviations.
+- Validate reporting / Recruiting operations — Walk one example from each market through stage reporting and verify access.
+Check — Can both regions explain a stage using the same definition while retaining necessary local differences?
+
+PILOT NOTES
+One role or team to test ______________________________________
+Owner and review date _________________________________________
+Current baseline ______________________________________________
+How we will check for unintended effects ______________________
+What would justify a wider rollout ____________________________
+
+ASHBY DOCUMENTATION
+Job templates — https://docs.ashbyhq.com/job-templates
+Interview plans and scheduling — https://docs.ashbyhq.com/interviews-and-scheduling
+Dashboards and filters — https://docs.ashbyhq.com/getting-started-with-analytics

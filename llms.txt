@@ -1,0 +1,26 @@
+# Ashby Community Exchange
+
+Explore dashboards, AI agents and workflows featured in Ashby customer stories. Try a sample and download a guide for your team.
+
+Independent community project based on public customer stories. The examples use sample data.
+
+## Customer guides
+
+- [Lovable — Hiring funnel dashboard](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/) Lovable moved a coding interview earlier. What would that change in your funnel?
+- [Supabase — Interview calibration agent](https://sinisterace.github.io/community-exchange/solution/interview-calibration/) Compare three interview notes and spot which judgments need more evidence.
+- [Legora — Hiring workflows for hypergrowth](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/) Choose which parts of a hiring plan to keep when you open a role in a new market.
+- [Kit — Flow, Focus, Friction](https://sinisterace.github.io/community-exchange/solution/flow-focus-friction/) Turn time in stage, source quality and interviewer load into a weekly decision.
+- [SEON — Missed follow-up review](https://sinisterace.github.io/community-exchange/solution/interviewer-coaching/) Find missed opportunities to ask a more useful follow-up in interviews.
+- [Accurx — Panel calibration map](https://sinisterace.github.io/community-exchange/solution/panel-calibration/) Use differences in pass rates to start a conversation about the interview bar.
+- [Attio — Outreach timing signals](https://sinisterace.github.io/community-exchange/solution/outreach-signals/) Turn context from recruiting conversations into a reason to revisit outreach.
+- [Camunda — Hiring delay investigation](https://sinisterace.github.io/community-exchange/solution/hiring-delay-investigation/) Trace slow hiring back to panel availability, stage order or decision ownership.
+- [monday.com — A three-group rollout plan](https://sinisterace.github.io/community-exchange/solution/change-champions/) Give pilot teams, design partners and local champions a concrete role in adoption.
+- [Accurx — Stalled stage report](https://sinisterace.github.io/community-exchange/solution/stalled-stage-report/) Bring overdue feedback and withdrawals into the same hiring manager discussion.
+
+## Collections
+
+- [Recruiting operations for hypergrowth](https://sinisterace.github.io/community-exchange/collections/hypergrowth/) As more teams open roles, find where your original process is starting to break.
+- [A more consistent interview panel](https://sinisterace.github.io/community-exchange/collections/interview-quality/) Bring interviewers together around what counts as evidence for a hiring decision.
+- [Where hiring slows down](https://sinisterace.github.io/community-exchange/collections/hiring-delays/) Decide whether to change a stage, add capacity or bring a decision-maker in sooner.
+
+[All guides in plain text](https://sinisterace.github.io/community-exchange/guides.txt)

@@ -1,0 +1,35 @@
+MISSED FOLLOW-UP REVIEW
+Ashby Community Exchange · Independent, unofficial concept
+
+HOW SEON APPROACHED IT
+Ashby One London 2026
+SEON uses agents to review interview transcripts. They look for inconsistencies between interviewers, flag risky questions and spot moments when a follow-up could have uncovered more detail.
+Product keynote · Interview calibration
+https://www.ashbyhq.com/ashby-one/2026/london/product-keynote
+
+TRY IT WITH YOUR TEAM
+
+A question can sound reasonable in isolation but leave a competency unexplored. Where would a follow-up have helped?
+
+Ashby features · Custom agents, Interview transcripts
+Before starting — Approved transcript access, a common question guide and a trained reviewer. Use a private coaching setting.
+
+[ ] 1. Select one question
+Choose a question used across comparable interviews. Write down what a useful answer would cover.
+
+[ ] 2. Ask for a missed probe
+Request the exact exchange, the topic left open and a neutral follow-up. Allow “insufficient context” as an answer.
+
+[ ] 3. Verify the surrounding dialogue
+Check whether the interviewer returned to that topic later. Keep one anonymized coaching example only if the reviewer agrees.
+
+PILOT NOTES
+One role or team to test ______________________________________
+Owner and review date _________________________________________
+Current baseline ______________________________________________
+How we will check for unintended effects ______________________
+What would justify a wider rollout ____________________________
+
+ASHBY DOCUMENTATION
+Agent use cases — https://docs.ashbyhq.com/ashby-agents-use-case-library
+Feedback forms and interviews — https://docs.ashbyhq.com/feedback-forms-and-interviews

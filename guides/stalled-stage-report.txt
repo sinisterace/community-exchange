@@ -1,0 +1,35 @@
+STALLED STAGE REPORT
+Ashby Community Exchange · Independent, unofficial concept
+
+HOW ACCURX APPROACHED IT
+Ashby One London 2026
+Accurx brought time in stage, scorecard deadlines and withdrawals to leadership when a stage stalled. The team also gave its people executive direct access to filter hiring reports.
+Data as Healthy Friction
+https://www.ashbyhq.com/ashby-one/2026/london/data-as-healthy-friction
+
+TRY IT WITH YOUR TEAM
+
+“We need feedback sooner” is easy to defer. Which wait is costing the team an opportunity to act?
+
+Ashby features · Time in stage, Feedback forms, Dashboards
+Before starting — Reliable stage dates, agreed feedback deadlines and a clear definition of voluntary withdrawal.
+
+[ ] 1. Set a comparison
+Select one role and one stage. Compare waiting time with a completed cohort for the same job family.
+
+[ ] 2. Add context
+Review overdue scorecards and withdrawal timing side by side. Read the reasons before drawing any causal conclusion.
+
+[ ] 3. Ask for one commitment
+Agree on a backup reviewer or protected debrief time. Name an owner and check the same measures next week.
+
+PILOT NOTES
+One role or team to test ______________________________________
+Owner and review date _________________________________________
+Current baseline ______________________________________________
+How we will check for unintended effects ______________________
+What would justify a wider rollout ____________________________
+
+ASHBY DOCUMENTATION
+Report Builder — https://docs.ashbyhq.com/report-builder-and-ai-assisted-report-builder
+Dashboards and filters — https://docs.ashbyhq.com/getting-started-with-analytics

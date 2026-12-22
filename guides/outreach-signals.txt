@@ -1,0 +1,34 @@
+OUTREACH TIMING SIGNALS
+Ashby Community Exchange · Independent, unofficial concept
+
+HOW ATTIO APPROACHED IT
+Ashby One London 2026
+Attio’s recruiters picked up on a change in leadership at a company they were already following. An agent connected the news to their outreach plans. A recruiter still decided whether to get in touch.
+Mapping Talent Intelligence
+https://www.ashbyhq.com/ashby-one/2026/london/mapping-talent-intelligence
+
+TRY IT WITH YOUR TEAM
+
+An important change at an employer may surface in a conversation long before the next sourcing review. How can that signal reach the right recruiter responsibly?
+
+Ashby features · Custom agents, Sourcing and outreach
+Before starting — Permission to use the source material, an approved target list and a recruiter responsible for verifying each signal.
+
+[ ] 1. Define a safe signal
+Start with public company developments. Exclude personal comments and sensitive information.
+
+[ ] 2. Create a review note
+Record the organization, public evidence, date and reason to check back. Discard unverified or stale information.
+
+[ ] 3. Decide whether to reach out
+Have a recruiter check relevance and contact preferences. Write any message from independently verified context.
+
+PILOT NOTES
+One role or team to test ______________________________________
+Owner and review date _________________________________________
+Current baseline ______________________________________________
+How we will check for unintended effects ______________________
+What would justify a wider rollout ____________________________
+
+ASHBY DOCUMENTATION
+Agent use cases — https://docs.ashbyhq.com/ashby-agents-use-case-library

@@ -1,0 +1,35 @@
+FLOW, FOCUS, FRICTION
+Ashby Community Exchange · Independent, unofficial concept
+
+HOW KIT APPROACHED IT
+Ashby One San Francisco 2026
+Kit’s recruiter built a shared dashboard and used a repeatable cycle of identifying a problem, checking data, testing a change and measuring the effect. Stage times, sources and panel workload informed different experiments.
+Using Data to Influence as a Solo TA Leader
+https://www.ashbyhq.com/ashby-one/2026/san-francisco/using-data-to-influence-as-a-solo-ta-leader
+
+TRY IT WITH YOUR TEAM
+
+A solo recruiter can easily spend the whole review meeting reporting numbers. Which one deserves a change this week?
+
+Ashby features · Dashboards, Time in stage, Source reporting
+Before starting — Agreed dates and stage definitions, reliable source data and a regular review with someone who can change priorities.
+
+[ ] 1. Flow · Find a wait
+Look at days in stage and pass-through together. For one slow stage, check if the delay comes before scheduling or after the interview.
+
+[ ] 2. Focus · Check the return
+Compare hires with applicant volume by source for similar roles. Flag small samples before shifting sourcing time.
+
+[ ] 3. Friction · Remove one constraint
+Check interviewer load against target start dates. Try widening one panel and revisit wait time and interview quality at the next review.
+
+PILOT NOTES
+One role or team to test ______________________________________
+Owner and review date _________________________________________
+Current baseline ______________________________________________
+How we will check for unintended effects ______________________
+What would justify a wider rollout ____________________________
+
+ASHBY DOCUMENTATION
+Dashboards and filters — https://docs.ashbyhq.com/getting-started-with-analytics
+Report Builder — https://docs.ashbyhq.com/report-builder-and-ai-assisted-report-builder

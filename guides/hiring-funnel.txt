@@ -1,0 +1,51 @@
+HIRING FUNNEL DASHBOARD
+Ashby Community Exchange · Independent, unofficial concept
+
+HOW LOVABLE APPROACHED IT
+Ashby One London 2026
+Lovable’s recruiting team looked at pass-through rates and found a sharp drop at a late AI coding interview. They moved that assessment earlier and planned interviewer capacity alongside the change.
+Debunking the Speed vs. Quality Myth
+https://www.ashbyhq.com/ashby-one/2026/london/debunking-the-speed-vs-quality-myth
+
+TRY IT WITH YOUR TEAM
+The exercise uses sample data.
+
+A team can spend hours interviewing people before it tests a skill that decides the outcome. Which step should move?
+
+Ashby features · Pass-through rates, Interview plans, Dashboard filters
+Before starting — A consistent stage order, completed cohorts and access to reports. Check stage groups before comparing old and new plans.
+
+[ ] 1. Map a comparable funnel
+Choose one job family. Write down the entry and exit condition for each stage. Separate open applications and check how skips or returns affect the counts.
+
+[ ] 2. Ask what changed
+Compare one stage across two periods. Read a sample of withdrawal reasons and ask the panel which evidence first ruled out a match. A low rate alone cannot explain the cause.
+
+[ ] 3. Pilot a different order
+If a late exercise tests an essential skill, try it earlier on one role. Review interviewer hours, candidate withdrawals and the quality of evidence at debrief before expanding.
+
+Rebuild the example
+Paste this tab-separated table into a spreadsheet. Each row is one closed cohort. Each column counts entries into that stage. No applications skip stages.
+
+Team	Cohort	Screen	Hiring manager	Panel	Work sample	Offer	Hires
+Engineering	Jan – Mar	228	142	94	72	21	16
+Engineering	Apr – Jun	260	170	106	80	32	25
+Product	Jan – Mar	105	71	47	31	15	11
+Product	Apr – Jun	120	86	45	28	17	13
+Design	Jan – Mar	80	51	27	19	12	9
+Design	Apr – Jun	96	62	38	18	12	10
+
+Divide the next count by the current count for each pass-through rate. Sum the counts before dividing to combine cohorts.
+Test a change — If everyone entering the panel first received a work sample, how many additional exercises would that require? Subtract work sample entries from panel entries. Estimate how many existing work sample exits could happen earlier. Subtract that estimate from panel entries to model the remaining sessions. Check candidate burden and withdrawals in a pilot.
+
+PILOT NOTES
+One role or team to test ______________________________________
+Owner and review date _________________________________________
+Current baseline ______________________________________________
+How we will check for unintended effects ______________________
+What would justify a wider rollout ____________________________
+
+ASHBY DOCUMENTATION
+Stage history and pass-through rates — https://docs.ashbyhq.com/how-does-editing-interview-plans-impact-passthrough-rate-reports
+Dashboards and filters — https://docs.ashbyhq.com/getting-started-with-analytics
+Report Builder — https://docs.ashbyhq.com/report-builder-and-ai-assisted-report-builder

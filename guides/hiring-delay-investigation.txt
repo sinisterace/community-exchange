@@ -1,0 +1,35 @@
+HIRING DELAY INVESTIGATION
+Ashby Community Exchange · Independent, unofficial concept
+
+HOW CAMUNDA APPROACHED IT
+Ashby One London 2026
+Camunda investigated a slowdown in sales hiring. The team found capacity constraints and out-of-order stage moves, then traced a key delay to disagreement between a manager and an executive over the hiring profile.
+When Scheduling Data Leads Somewhere Unexpected
+https://www.ashbyhq.com/ashby-one/2026/london/when-scheduling-data-leads-somewhere-unexpected
+
+TRY IT WITH YOUR TEAM
+
+Time to hire rises in one department. Is scheduling slow, or is the team waiting for an unplanned decision?
+
+Ashby features · Scheduling, Interview plans, Stage reporting
+Before starting — Stage timestamps, access to panel availability and a hiring manager willing to reconstruct a delayed decision.
+
+[ ] 1. Rebuild the timeline
+For a delayed role, separate the time spent booking, waiting for feedback and waiting for a decision. Check for skipped stages.
+
+[ ] 2. Test the apparent cause
+Compare calendar availability with the real panel roster. Ask the coordinator where the handoff stalled.
+
+[ ] 3. Clarify decision rights
+Invite everyone who can block a decision to intake. Agree on criteria and document who makes the final call.
+
+PILOT NOTES
+One role or team to test ______________________________________
+Owner and review date _________________________________________
+Current baseline ______________________________________________
+How we will check for unintended effects ______________________
+What would justify a wider rollout ____________________________
+
+ASHBY DOCUMENTATION
+Interview plans and scheduling — https://docs.ashbyhq.com/interviews-and-scheduling
+Stage history and pass-through rates — https://docs.ashbyhq.com/how-does-editing-interview-plans-impact-passthrough-rate-reports

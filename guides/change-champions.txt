@@ -1,0 +1,35 @@
+A THREE-GROUP ROLLOUT PLAN
+Ashby Community Exchange · Independent, unofficial concept
+
+HOW MONDAY.COM APPROACHED IT
+Ashby One London 2026
+monday.com brought a trusted group into evaluation, involved local design partners in real hiring scenarios and equipped champions to support peers after launch.
+Process Design with People at Its Heart
+https://www.ashbyhq.com/ashby-one/2026/london/process-design-with-people-at-its-heart
+
+TRY IT WITH YOUR TEAM
+
+A process that works for central operations may break on the first local hire. Who tests the assumptions and supports the change?
+
+Ashby features · Interview plans, Job templates, Team training
+Before starting — Representative users, realistic test cases without applicant data and protected time for ongoing support.
+
+[ ] 1. Pilot the decision
+Choose a recruiter and manager trusted by peers. Have them document the hardest handoff and a clear pass condition.
+
+[ ] 2. Give design partners real work
+Ask local operators to open a sample job and walk through its interview plan. Capture exceptions and decide which ones block rollout.
+
+[ ] 3. Support champions
+Assign a local contact and escalation route. Brief champions before changes and bring recurring questions into training.
+
+PILOT NOTES
+One role or team to test ______________________________________
+Owner and review date _________________________________________
+Current baseline ______________________________________________
+How we will check for unintended effects ______________________
+What would justify a wider rollout ____________________________
+
+ASHBY DOCUMENTATION
+Job templates — https://docs.ashbyhq.com/job-templates
+Interview plans and scheduling — https://docs.ashbyhq.com/interviews-and-scheduling

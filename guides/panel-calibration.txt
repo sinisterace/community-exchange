@@ -1,0 +1,35 @@
+PANEL CALIBRATION MAP
+Ashby Community Exchange · Independent, unofficial concept
+
+HOW ACCURX APPROACHED IT
+Ashby One London 2026
+A talent partner at Accurx compared pass rates on a values panel and used a gap to start a calibration discussion. The gap gave the panel a reason to revisit its expectations together.
+Data as Healthy Friction
+https://www.ashbyhq.com/ashby-one/2026/london/data-as-healthy-friction
+
+TRY IT WITH YOUR TEAM
+
+Two panelists can interpret the same competency differently. How do you surface a difference without turning the review into a leaderboard?
+
+Ashby features · Interview feedback, Reporting
+Before starting — Comparable interview assignments, a sufficient sample, restricted visibility and a facilitator who understands the rubric.
+
+[ ] 1. Hold the context steady
+Compare only the same stage and similar jobs. Show denominators and suppress small groups.
+
+[ ] 2. Check the mix
+Look for uneven assignment patterns, interviewer training rounds or differences in role level before interpreting a gap.
+
+[ ] 3. Calibrate privately
+Have the panel annotate a fictional response independently. Agree on what earns each rating and review the rubric again after another cycle.
+
+PILOT NOTES
+One role or team to test ______________________________________
+Owner and review date _________________________________________
+Current baseline ______________________________________________
+How we will check for unintended effects ______________________
+What would justify a wider rollout ____________________________
+
+ASHBY DOCUMENTATION
+Report Builder — https://docs.ashbyhq.com/report-builder-and-ai-assisted-report-builder
+Feedback forms and interviews — https://docs.ashbyhq.com/feedback-forms-and-interviews
