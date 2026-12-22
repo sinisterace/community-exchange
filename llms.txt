@@ -1,6 +1,6 @@
 # Ashby Community Exchange
 
-Try ten interactive hiring walkthroughs from nine customer stories. Explore hiring funnels, scheduling delays, interview calibration and more in Ashby.
+Explore ten interactive walkthroughs of how recruiting teams use Ashby to build reports, set up interviews and source candidates.
 
 ## Customer guides
 
