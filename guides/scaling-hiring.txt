@@ -1,14 +1,12 @@
 HIRING WORKFLOWS FOR HYPERGROWTH
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW LEGORA APPROACHED IT
-Ashby customer story
 As Legora grew, teams set up similar jobs differently. That made hiring data hard to compare. The talent team started standardizing templates for roles it hires for often, including sales and engineering, and used access roles to manage who could see each job.
 How Legora rebuilt its hiring processes
 https://www.ashbyhq.com/customers/legora
 
 TRY IT WITH YOUR TEAM
-Choose the example workflow closest to your situation.
 
 When teams copy old jobs to move quickly, the same role can acquire different stages in each market. How do you regain a usable baseline while hiring continues?
 
@@ -25,7 +23,7 @@ Pair a recruiter with a local hiring manager. Walk through a new opening using t
 Ask a second team to repeat the process without help. Confirm access, compare stage definitions and assign a review date before extending the template.
 
 Set up a job in a new market with Ashby
-Start in Jobs → Jobs with an active job template, a location and a shared interview plan. This example uses a Frontend Engineer template with a team and no preset location. Check your permissions before making changes in your workspace.
+Open Jobs and choose a template with a shared interview plan. For this role, you’ll set the location to Singapore.
 
 1. Create a job
 On the Jobs page, click Create Job. You’ll set up a recurring engineering role for a new market.
@@ -34,7 +32,7 @@ On the Jobs page, click Create Job. You’ll set up a recurring engineering role
 Open Templates. A shared starting point keeps teams from copying an old job with outdated settings.
 
 3. Choose Frontend Engineer
-Select the active Frontend Engineer template. In this example, the title and team carry over and the location stays blank.
+Select the Frontend Engineer template. It fills in the job title and team, leaving the location open.
 
 4. Set the local office
 Open Location on this job. A change here leaves the shared template available for other markets.
@@ -52,13 +50,14 @@ Choose Engineering Interview Plan. Its technical stages give teams a common way 
 Check that the technical quiz comes before the onsite. Click Continue to review the hiring team.
 
 9. Check the hiring team
-Review the sample hiring manager and recruiter roles. Check access permissions separately, then click Continue.
+Check the hiring manager and recruiter roles, then select Continue.
 
 10. Review the draft
 Click Go to Job. Leave the job in draft until the local team has checked the posting and interview logistics.
 
 Keep stage definitions and assessment criteria consistent across offices. Check local posting requirements, interview logistics and access separately before opening the job.
 
+Example hiring plans
 More openings
 Recruiters keep copying different versions of the same job.
 - Choose a baseline / Recruiting operations — Compare recent openings and select the common stages for one job family.
@@ -70,7 +69,7 @@ New departments
 Different managers expect different people to own hiring decisions.
 - Agree on the decision / Department lead — Assign the person accountable for the final call and a backup for absences.
 - Map responsibilities / Recruiting operations — Pair each interview with a competency and check which roles need access.
-- Practice the debrief / Hiring manager — Walk a fictional scorecard through the panel and confirm who resolves disagreement.
+- Practice the debrief / Hiring manager — Review a practice scorecard with the panel and confirm who resolves disagreements.
 Check — Ask two interviewers independently who owns a delayed decision. Do their answers match?
 
 New markets

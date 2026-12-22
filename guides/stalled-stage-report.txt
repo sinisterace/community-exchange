@@ -1,8 +1,7 @@
 STALLED STAGE REPORT
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW ACCURX APPROACHED IT
-Ashby One London 2026
 Accurx brought time in stage, scorecard deadlines and withdrawals to leadership when a stage stalled. The team also gave its people executive direct access to filter hiring reports.
 Data as Healthy Friction
 https://www.ashbyhq.com/ashby-one/2026/london/data-as-healthy-friction
@@ -24,7 +23,7 @@ Review overdue scorecards and withdrawal timing side by side. Read the reasons b
 Agree on a backup reviewer or protected debrief time. Name an owner and check the same measures next week.
 
 Investigate missing feedback
-Use the public report examples to learn what to inspect. Each chart has its own sample data. In your workspace, match the role, stage and dates before comparing reports.
+Match the role, stage and date range before you compare two reports.
 
 1. Find a stage to investigate
 Start with Time in Process on a job dashboard. Inspect the panel’s 12-day median. Separate time spent scheduling from the wait for written feedback.
@@ -57,7 +56,7 @@ Four scorecards were late. Two people withdrew, one before a deadline passed. Wh
 Suggested next step — The timeline warrants a closer look
 One withdrawal preceded the deadline. Verify reasons individually and test an earlier debrief.
 
-Guided exercise · Sample scenario
+Practice scenario
 A hiring manager wants to know whether waiting for feedback is costing the team candidates. What can you establish?
 
 1. For the same role and stage, the median wait rose from three days to six.

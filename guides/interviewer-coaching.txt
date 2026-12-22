@@ -1,11 +1,8 @@
 MISSED FOLLOW-UP REVIEW
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW SEON APPROACHED IT
-Ashby One London 2026
 SEON uses agents to review interview transcripts. They look for inconsistencies between interviewers, flag risky questions and spot moments when a follow-up could have uncovered more detail.
-Product keynote · Interview calibration
-https://www.ashbyhq.com/ashby-one/2026/london/product-keynote
 
 TRY IT WITH YOUR TEAM
 
@@ -24,10 +21,10 @@ Request the exact exchange, the topic left open and a neutral follow-up. Allow �
 Check whether the interviewer returned to that topic later. Keep one anonymized coaching example only if the reviewer agrees.
 
 Review missed interview follow-ups
-Start in Ashby AI with permission to create a personal agent. Use the sample text below to test the instructions. This walkthrough runs locally.
+Create a personal agent in Ashby AI and test the instructions with the example below.
 
 1. Open your personal agents
-Choose My Agents in Ashby AI. This exercise reviews the interviewer’s follow-up on a sample exchange.
+Choose My Agents in Ashby AI to start building an interview coach.
 
 2. Create a private coach
 Select Add Personal Agent. Start with an example the interviewer can review privately.
@@ -45,7 +42,7 @@ Click Instructions to ask for a quote, a neutral follow-up and any later answer 
 Confirm that the prompt focuses on the interviewer’s technique and allows for missing context. Continue to the trigger settings.
 
 7. Run only when asked
-Keep the mention trigger and create the sample agent. The reviewer chooses each exchange to check.
+Keep the mention trigger and create the agent. The reviewer chooses each exchange to check.
 
 8. Start a coaching review
 Choose Use Agent in a new chat. Start with a short exchange about ownership.
@@ -71,7 +68,7 @@ The first answer said “we.” Later, the speaker said “I owned the rollback 
 Suggested next step — Ask about ownership sooner next time
 The later answer supplies the evidence. A useful earlier question would be “What part of the turnaround did you own?”
 
-Guided exercise · Sample scenario
+Practice scenario
 A candidate says, “We turned the launch around in a week.” The interviewer moves to the next question. What did the panel miss?
 
 1. The rubric asks for an example of personal ownership. The answer describes a team outcome.

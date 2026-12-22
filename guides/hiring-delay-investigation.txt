@@ -1,8 +1,7 @@
 HIRING DELAY INVESTIGATION
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW CAMUNDA APPROACHED IT
-Ashby One London 2026
 Camunda investigated a slowdown in sales hiring. The team found capacity constraints and out-of-order stage moves, then traced a key delay to disagreement between a manager and an executive over the hiring profile.
 When Scheduling Data Leads Somewhere Unexpected
 https://www.ashbyhq.com/ashby-one/2026/london/when-scheduling-data-leads-somewhere-unexpected
@@ -24,7 +23,7 @@ Compare calendar availability with the real panel roster. Ask the coordinator wh
 Invite everyone who can block a decision to intake. Agree on criteria and document who makes the final call.
 
 Trace a hiring delay through scheduling
-Use the public report examples to learn what to inspect. Each chart has its own sample data. In your workspace, match the role, stage and dates before comparing reports. This exercise uses advanced scheduling reports.
+Open the advanced scheduling reports. Match the role, stage and date range before you compare two reports.
 
 1. Start with a weekly view
 In Scheduling Turnaround Times, check the weekly grouping. This report measures the wait from entering a stage to booking an interview.
@@ -54,7 +53,7 @@ Feedback took two days, then the decision took ten more. Calendars had space. Wh
 Suggested next step — Who can approve the role level?
 The delay came after the panel. Check whether an approver reopened the role criteria.
 
-Guided exercise · Sample scenario
+Practice scenario
 A sales hire waited twelve days between the panel and the final decision. Where did the time go?
 
 1. The panel completed feedback in two days. Another ten days passed before a decision appeared.

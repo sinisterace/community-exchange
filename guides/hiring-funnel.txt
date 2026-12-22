@@ -1,14 +1,12 @@
 HIRING FUNNEL DASHBOARD
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW LOVABLE APPROACHED IT
-Ashby One London 2026
 Lovable’s recruiting team looked at pass-through rates and found a sharp drop at a late AI coding interview. They moved that assessment earlier and planned interviewer capacity alongside the change.
 Debunking the Speed vs. Quality Myth
 https://www.ashbyhq.com/ashby-one/2026/london/debunking-the-speed-vs-quality-myth
 
 TRY IT WITH YOUR TEAM
-The exercise uses sample data.
 
 A team can spend hours interviewing people before it tests a skill that decides the outcome. Which step should move?
 
@@ -25,10 +23,10 @@ Compare one stage across two periods. Read a sample of withdrawal reasons and as
 If a late exercise tests an essential skill, try it earlier on one role. Review interviewer hours, candidate withdrawals and the quality of evidence at debrief before expanding.
 
 Build a hiring funnel in Ashby
-For this example, start in Reports → Report Builder with an existing dashboard called Engineering hiring. To repeat it in your workspace, check your reporting permissions and dashboard access.
+Open Report Builder under Reports and choose a dashboard for the new report.
 
 1. Open Report Templates
-In Report Builder, click Report Templates in the left sidebar. You can build this funnel from a preset report.
+Select Report Templates in the sidebar to start with a preset funnel report.
 
 2. Choose a pass-through report
 Under Conversion Rates, select Passthrough Rates With Groupings to see what share of candidates move to the next stage.
@@ -52,10 +50,10 @@ Set the department to Engineering. This group follows the same interview plan an
 Only 21 of 72 people advanced from work sample to offer. Click Save Report to add this funnel to a dashboard.
 
 9. Choose a dashboard
-Open Add to Dashboards and select Engineering hiring. The report title is already filled in for this example.
+Open Add to Dashboards and select Engineering hiring.
 
 10. Add the report to the dashboard
-Check who has access before sharing results. Click Save Report to open the sample dashboard.
+Click Save Report to see the funnel on the Engineering hiring dashboard.
 
 In this example, 21 of 72 people pass the work sample, or 29.2%. Sending it to all 94 panel candidates would mean 22 more exercises. Check withdrawals alongside any time saved.
 

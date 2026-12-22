@@ -1,19 +1,15 @@
 INTERVIEW CALIBRATION AGENT
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW SUPABASE APPROACHED IT
-Ashby One London 2026
-At Ashby One in San Francisco, Supabase designed an agent to evaluate bar raiser interviews. This exercise borrows a technique Ashby showed in London. Each finding points back to the interviewer’s own words.
-Product keynote · Interview calibration
-https://www.ashbyhq.com/ashby-one/2026/london/product-keynote
+Supabase designed an agent to evaluate bar raiser interviews. You can apply the same idea by asking which parts of the interviewer’s notes support their recommendation.
 
 TRY IT WITH YOUR TEAM
-Use the sample interviews to test the prompt.
 
 A strong recommendation can hide a gap in the interview notes. How can a panel tell which conclusions the conversation actually supports?
 
 Ashby features · Custom agents, Feedback forms, Interview notes
-Before starting — An agreed competency, approved interview records and a human reviewer. Test on invented examples first and confirm your recording and access policies.
+Before starting — Choose one skill, a set of interview notes approved for coaching and a reviewer who knows the hiring criteria.
 
 [ ] 1. Define evidence for one competency
 With the panel, write down one observable behavior and one example that falls short of documenting it. Agree on the difference between missing evidence and poor performance.
@@ -25,10 +21,10 @@ Use one detailed note and one vague note. Ask for an exact supporting passage an
 Check the original notes together. Decide whether to clarify the feedback, improve a question or leave the record alone. Keep every hiring decision with the panel.
 
 Build an interview calibration agent in Ashby
-Start in Ashby AI. In your own workspace, check that custom agents are enabled and you have permission to create personal agents. Test with a fictional note before using approved interview material.
+Open My Agents in Ashby AI. You’ll need permission to create personal agents.
 
 1. Open My Agents
-In Ashby AI, select My Agents in the left sidebar. Start with a personal agent so you can test it before sharing anything.
+In Ashby AI, select My Agents in the left sidebar.
 
 2. Add a personal agent
 Click Add Personal Agent to build a repeatable check for bar raiser feedback.

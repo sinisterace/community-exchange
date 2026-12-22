@@ -1,8 +1,7 @@
 PANEL CALIBRATION MAP
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW ACCURX APPROACHED IT
-Ashby One London 2026
 A talent partner at Accurx compared pass rates on a values panel and used a gap to start a calibration discussion. The gap gave the panel a reason to revisit its expectations together.
 Data as Healthy Friction
 https://www.ashbyhq.com/ashby-one/2026/london/data-as-healthy-friction
@@ -21,10 +20,10 @@ Compare only the same stage and similar jobs. Show denominators and suppress sma
 Look for uneven assignment patterns, interviewer training rounds or differences in role level before interpreting a gap.
 
 [ ] 3. Calibrate privately
-Have the panel annotate a fictional response independently. Agree on what earns each rating and review the rubric again after another cycle.
+Have each panelist mark up the same practice response. Agree on what earns each rating and review the rubric again after another cycle.
 
 Compare interview ratings fairly
-Use the public report examples to learn what to inspect. Each chart has its own sample data. In your workspace, match the role, stage and dates before comparing reports. Keep individual comparisons private.
+Match the role, stage and date range before you compare two reports. Keep individual comparisons private.
 
 1. Open interview feedback
 Choose Interviews & Feedback on a job. Start with a single interview type so a change in the mix of interviews cannot explain the whole gap.
@@ -57,12 +56,12 @@ One panelist passed 14 of 20 interviews and another passed 8 of 20. Most senior 
 Suggested next step — Compare similar jobs and levels
 A 30-point gap deserves investigation. Different assignments can change the rate even when interviewers apply the same rubric.
 
-Guided exercise · Sample scenario
+Practice scenario
 Two interviewers on a values panel passed 14 of 20 and 8 of 20 interviews. What would you check before changing the rubric?
 
 1. Both groups used the same rubric and interview stage. The gap is 30 percentage points.
 2. One interviewer handled most of the senior roles. Compare like-for-like assignments before interpreting the gap.
-3. Give both panelists the same fictional answer and ask each to underline the words that support their assessment.
+3. Give both panelists the same practice answer and ask each to underline the words that support their assessment.
 
 Agree on one example of adequate evidence. Revisit the gap after the next comparable set of interviews.
 

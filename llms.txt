@@ -2,8 +2,6 @@
 
 Explore ten interactive Ashby walkthroughs from nine customer stories. Find hiring delays, improve interviews, scale hiring or focus your sourcing.
 
-Independent community project based on public customer stories. The examples use sample data.
-
 ## Customer guides
 
 [Browse all guides](https://sinisterace.github.io/community-exchange/guides/)
@@ -35,7 +33,7 @@ Independent community project based on public customer stories. The examples use
 
 ### Scale your hiring
 
-- [Legora — Set up a job in a new market with Ashby](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/walkthrough/) Legora standardized recurring roles across markets. Create a sample Frontend Engineer job for Singapore and keep the interview stages consistent.
+- [Legora — Set up a job in a new market with Ashby](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/walkthrough/) Legora standardized recurring roles across markets. Set up a Frontend Engineer job for Singapore and keep the interview stages consistent.
 - [monday.com — Pilot a shared interview plan](https://sinisterace.github.io/community-exchange/solution/change-champions/walkthrough/) monday.com tested changes with local teams. Find a stage that needs a decision before the team switches plans.
 
 ### Focus your sourcing

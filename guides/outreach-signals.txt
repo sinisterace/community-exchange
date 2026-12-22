@@ -1,8 +1,7 @@
 OUTREACH TIMING SIGNALS
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW ATTIO APPROACHED IT
-Ashby One London 2026
 Attio’s recruiters picked up on a change in leadership at a company they were already following. An agent connected the news to their outreach plans. A recruiter still decided whether to get in touch.
 Mapping Talent Intelligence
 https://www.ashbyhq.com/ashby-one/2026/london/mapping-talent-intelligence
@@ -24,7 +23,7 @@ Record the organization, public evidence, date and reason to check back. Discard
 Have a recruiter check relevance and contact preferences. Write any message from independently verified context.
 
 Review an outreach signal
-Start in Ashby AI with permission to create a personal agent. Use the sample text below to test the instructions. This walkthrough runs locally.
+Create a personal agent in Ashby AI and test the instructions with the example below.
 
 1. Open My Agents
 In Ashby AI, choose My Agents. Create a personal agent that flags changes for a recruiter to verify.
@@ -39,7 +38,7 @@ Click the description field to ask for a check on company news, public evidence 
 Choose Generate draft. Check the suggested instructions carefully before using them with any notes.
 
 5. Review the instructions
-Check that the example requires evidence, respects a contact pause and never sends a message. Choose Continue.
+Check that the agent verifies the news and respects requests to pause contact. Choose Continue.
 
 6. Keep the recruiter in control
 Leave the schedule off and keep the mention trigger. Select Create Agent to try a single signal.
@@ -51,9 +50,9 @@ In a new chat, choose Use Agent. The next example is a company announcement with
 Select Outreach signals to attach the review instructions to the chat.
 
 9. Test the contact pause
-Click send to inspect the sample. Does a leadership change override a request to wait?
+Click Send to review the announcement. Does a leadership change override a request to wait?
 
-Verify the event publicly and check the contact preference. A reminder to review a signal does not authorize outreach.
+Verify the event publicly and check the contact preference. Wait until the requested date before reaching out.
 
 Sample instructions
 Extract a company event and identify what still needs verification. Separate public evidence from private comments. Check any contact pause. Suggest a date to review the signal. Never draft or send outreach.
@@ -68,7 +67,7 @@ The company confirmed a leadership change. The contact asked for a pause until n
 Suggested next step — Set a reminder for next quarter
 The news gives a reason to review the account. Recheck the role and contact preference when the pause ends.
 
-Guided exercise · Sample scenario
+Practice scenario
 A recruiter hears about a leadership change at a company the sourcing team follows. Is it time to reach out?
 
 1. An internal note mentions a possible change. Keep it out of outreach while you look for a public announcement.

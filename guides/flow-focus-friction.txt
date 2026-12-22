@@ -1,8 +1,7 @@
 FLOW, FOCUS, FRICTION
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW KIT APPROACHED IT
-Ashby One San Francisco 2026
 Kit’s recruiter built a shared dashboard and used a repeatable cycle of identifying a problem, checking data, testing a change and measuring the effect. Stage times, sources and panel workload informed different experiments.
 Using Data to Influence as a Solo TA Leader
 https://www.ashbyhq.com/ashby-one/2026/san-francisco/using-data-to-influence-as-a-solo-ta-leader
@@ -24,7 +23,7 @@ Compare hires with applicant volume by source for similar roles. Flag small samp
 Check interviewer load against target start dates. Try widening one panel and revisit wait time and interview quality at the next review.
 
 Choose where to spend recruiting time
-Use the public report examples to learn what to inspect. Each chart has its own sample data. In your workspace, match the role, stage and dates before comparing reports.
+Match the role, stage and date range before you compare two reports.
 
 1. Check where applicants come from
 Open Source Details on the job dashboard. Kit’s weekly review asks which channels deserve more recruiting time.
@@ -54,7 +53,7 @@ Seven of nine days at panel are spent booking. One of two interviewers is away n
 Suggested next step — Arrange a trained backup
 Adding applicants could lengthen the queue. A backup tests whether panel capacity is the constraint.
 
-Guided exercise · Sample scenario
+Practice scenario
 The hiring manager has ten minutes for a weekly review. Which part of the funnel needs attention first?
 
 1. The panel stage takes nine days. Booking the interview accounts for seven. The pass-through rate is steady.

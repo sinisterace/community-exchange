@@ -2,8 +2,6 @@
 
 Explore ten interactive Ashby walkthroughs from nine customer stories. Find hiring delays, improve interviews, scale hiring or focus your sourcing.
 
-Independent community project based on public customer stories. The examples use sample data.
-
 ## Customer guides
 
 [Browse all guides](https://sinisterace.github.io/community-exchange/guides/)
@@ -35,7 +33,7 @@ Independent community project based on public customer stories. The examples use
 
 ### Scale your hiring
 
-- [Legora — Set up a job in a new market with Ashby](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/walkthrough/) Legora standardized recurring roles across markets. Create a sample Frontend Engineer job for Singapore and keep the interview stages consistent.
+- [Legora — Set up a job in a new market with Ashby](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/walkthrough/) Legora standardized recurring roles across markets. Set up a Frontend Engineer job for Singapore and keep the interview stages consistent.
 - [monday.com — Pilot a shared interview plan](https://sinisterace.github.io/community-exchange/solution/change-champions/walkthrough/) monday.com tested changes with local teams. Find a stage that needs a decision before the team switches plans.
 
 ### Focus your sourcing
@@ -55,16 +53,14 @@ Independent community project based on public customer stories. The examples use
 
 https://sinisterace.github.io/community-exchange/solution/hiring-funnel/
 HIRING FUNNEL DASHBOARD
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW LOVABLE APPROACHED IT
-Ashby One London 2026
 Lovable’s recruiting team looked at pass-through rates and found a sharp drop at a late AI coding interview. They moved that assessment earlier and planned interviewer capacity alongside the change.
 Debunking the Speed vs. Quality Myth
 https://www.ashbyhq.com/ashby-one/2026/london/debunking-the-speed-vs-quality-myth
 
 TRY IT WITH YOUR TEAM
-The exercise uses sample data.
 
 A team can spend hours interviewing people before it tests a skill that decides the outcome. Which step should move?
 
@@ -81,10 +77,10 @@ Compare one stage across two periods. Read a sample of withdrawal reasons and as
 If a late exercise tests an essential skill, try it earlier on one role. Review interviewer hours, candidate withdrawals and the quality of evidence at debrief before expanding.
 
 Build a hiring funnel in Ashby
-For this example, start in Reports → Report Builder with an existing dashboard called Engineering hiring. To repeat it in your workspace, check your reporting permissions and dashboard access.
+Open Report Builder under Reports and choose a dashboard for the new report.
 
 1. Open Report Templates
-In Report Builder, click Report Templates in the left sidebar. You can build this funnel from a preset report.
+Select Report Templates in the sidebar to start with a preset funnel report.
 
 2. Choose a pass-through report
 Under Conversion Rates, select Passthrough Rates With Groupings to see what share of candidates move to the next stage.
@@ -108,10 +104,10 @@ Set the department to Engineering. This group follows the same interview plan an
 Only 21 of 72 people advanced from work sample to offer. Click Save Report to add this funnel to a dashboard.
 
 9. Choose a dashboard
-Open Add to Dashboards and select Engineering hiring. The report title is already filled in for this example.
+Open Add to Dashboards and select Engineering hiring.
 
 10. Add the report to the dashboard
-Check who has access before sharing results. Click Save Report to open the sample dashboard.
+Click Save Report to see the funnel on the Engineering hiring dashboard.
 
 In this example, 21 of 72 people pass the work sample, or 29.2%. Sending it to all 94 panel candidates would mean 22 more exercises. Check withdrawals alongside any time saved.
 
@@ -149,21 +145,17 @@ Stage history and pass-through rates — https://docs.ashbyhq.com/how-does-editi
 
 https://sinisterace.github.io/community-exchange/solution/interview-calibration/
 INTERVIEW CALIBRATION AGENT
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW SUPABASE APPROACHED IT
-Ashby One London 2026
-At Ashby One in San Francisco, Supabase designed an agent to evaluate bar raiser interviews. This exercise borrows a technique Ashby showed in London. Each finding points back to the interviewer’s own words.
-Product keynote · Interview calibration
-https://www.ashbyhq.com/ashby-one/2026/london/product-keynote
+Supabase designed an agent to evaluate bar raiser interviews. You can apply the same idea by asking which parts of the interviewer’s notes support their recommendation.
 
 TRY IT WITH YOUR TEAM
-Use the sample interviews to test the prompt.
 
 A strong recommendation can hide a gap in the interview notes. How can a panel tell which conclusions the conversation actually supports?
 
 Ashby features · Custom agents, Feedback forms, Interview notes
-Before starting — An agreed competency, approved interview records and a human reviewer. Test on invented examples first and confirm your recording and access policies.
+Before starting — Choose one skill, a set of interview notes approved for coaching and a reviewer who knows the hiring criteria.
 
 [ ] 1. Define evidence for one competency
 With the panel, write down one observable behavior and one example that falls short of documenting it. Agree on the difference between missing evidence and poor performance.
@@ -175,10 +167,10 @@ Use one detailed note and one vague note. Ask for an exact supporting passage an
 Check the original notes together. Decide whether to clarify the feedback, improve a question or leave the record alone. Keep every hiring decision with the panel.
 
 Build an interview calibration agent in Ashby
-Start in Ashby AI. In your own workspace, check that custom agents are enabled and you have permission to create personal agents. Test with a fictional note before using approved interview material.
+Open My Agents in Ashby AI. You’ll need permission to create personal agents.
 
 1. Open My Agents
-In Ashby AI, select My Agents in the left sidebar. Start with a personal agent so you can test it before sharing anything.
+In Ashby AI, select My Agents in the left sidebar.
 
 2. Add a personal agent
 Click Add Personal Agent to build a repeatable check for bar raiser feedback.
@@ -245,16 +237,14 @@ Feedback forms and interviews — https://docs.ashbyhq.com/feedback-forms-and-in
 
 https://sinisterace.github.io/community-exchange/solution/scaling-hiring/
 HIRING WORKFLOWS FOR HYPERGROWTH
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW LEGORA APPROACHED IT
-Ashby customer story
 As Legora grew, teams set up similar jobs differently. That made hiring data hard to compare. The talent team started standardizing templates for roles it hires for often, including sales and engineering, and used access roles to manage who could see each job.
 How Legora rebuilt its hiring processes
 https://www.ashbyhq.com/customers/legora
 
 TRY IT WITH YOUR TEAM
-Choose the example workflow closest to your situation.
 
 When teams copy old jobs to move quickly, the same role can acquire different stages in each market. How do you regain a usable baseline while hiring continues?
 
@@ -271,7 +261,7 @@ Pair a recruiter with a local hiring manager. Walk through a new opening using t
 Ask a second team to repeat the process without help. Confirm access, compare stage definitions and assign a review date before extending the template.
 
 Set up a job in a new market with Ashby
-Start in Jobs → Jobs with an active job template, a location and a shared interview plan. This example uses a Frontend Engineer template with a team and no preset location. Check your permissions before making changes in your workspace.
+Open Jobs and choose a template with a shared interview plan. For this role, you’ll set the location to Singapore.
 
 1. Create a job
 On the Jobs page, click Create Job. You’ll set up a recurring engineering role for a new market.
@@ -280,7 +270,7 @@ On the Jobs page, click Create Job. You’ll set up a recurring engineering role
 Open Templates. A shared starting point keeps teams from copying an old job with outdated settings.
 
 3. Choose Frontend Engineer
-Select the active Frontend Engineer template. In this example, the title and team carry over and the location stays blank.
+Select the Frontend Engineer template. It fills in the job title and team, leaving the location open.
 
 4. Set the local office
 Open Location on this job. A change here leaves the shared template available for other markets.
@@ -298,13 +288,14 @@ Choose Engineering Interview Plan. Its technical stages give teams a common way 
 Check that the technical quiz comes before the onsite. Click Continue to review the hiring team.
 
 9. Check the hiring team
-Review the sample hiring manager and recruiter roles. Check access permissions separately, then click Continue.
+Check the hiring manager and recruiter roles, then select Continue.
 
 10. Review the draft
 Click Go to Job. Leave the job in draft until the local team has checked the posting and interview logistics.
 
 Keep stage definitions and assessment criteria consistent across offices. Check local posting requirements, interview logistics and access separately before opening the job.
 
+Example hiring plans
 More openings
 Recruiters keep copying different versions of the same job.
 - Choose a baseline / Recruiting operations — Compare recent openings and select the common stages for one job family.
@@ -316,7 +307,7 @@ New departments
 Different managers expect different people to own hiring decisions.
 - Agree on the decision / Department lead — Assign the person accountable for the final call and a backup for absences.
 - Map responsibilities / Recruiting operations — Pair each interview with a competency and check which roles need access.
-- Practice the debrief / Hiring manager — Walk a fictional scorecard through the panel and confirm who resolves disagreement.
+- Practice the debrief / Hiring manager — Review a practice scorecard with the panel and confirm who resolves disagreements.
 Check — Ask two interviewers independently who owns a delayed decision. Do their answers match?
 
 New markets
@@ -342,10 +333,9 @@ Dashboards and filters — https://docs.ashbyhq.com/getting-started-with-analyti
 
 https://sinisterace.github.io/community-exchange/solution/flow-focus-friction/
 FLOW, FOCUS, FRICTION
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW KIT APPROACHED IT
-Ashby One San Francisco 2026
 Kit’s recruiter built a shared dashboard and used a repeatable cycle of identifying a problem, checking data, testing a change and measuring the effect. Stage times, sources and panel workload informed different experiments.
 Using Data to Influence as a Solo TA Leader
 https://www.ashbyhq.com/ashby-one/2026/san-francisco/using-data-to-influence-as-a-solo-ta-leader
@@ -367,7 +357,7 @@ Compare hires with applicant volume by source for similar roles. Flag small samp
 Check interviewer load against target start dates. Try widening one panel and revisit wait time and interview quality at the next review.
 
 Choose where to spend recruiting time
-Use the public report examples to learn what to inspect. Each chart has its own sample data. In your workspace, match the role, stage and dates before comparing reports.
+Match the role, stage and date range before you compare two reports.
 
 1. Check where applicants come from
 Open Source Details on the job dashboard. Kit’s weekly review asks which channels deserve more recruiting time.
@@ -397,7 +387,7 @@ Seven of nine days at panel are spent booking. One of two interviewers is away n
 Suggested next step — Arrange a trained backup
 Adding applicants could lengthen the queue. A backup tests whether panel capacity is the constraint.
 
-Guided exercise · Sample scenario
+Practice scenario
 The hiring manager has ten minutes for a weekly review. Which part of the funnel needs attention first?
 
 1. The panel stage takes nine days. Booking the interview accounts for seven. The pass-through rate is steady.
@@ -421,13 +411,10 @@ Report Builder — https://docs.ashbyhq.com/report-builder-and-ai-assisted-repor
 
 https://sinisterace.github.io/community-exchange/solution/interviewer-coaching/
 MISSED FOLLOW-UP REVIEW
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW SEON APPROACHED IT
-Ashby One London 2026
 SEON uses agents to review interview transcripts. They look for inconsistencies between interviewers, flag risky questions and spot moments when a follow-up could have uncovered more detail.
-Product keynote · Interview calibration
-https://www.ashbyhq.com/ashby-one/2026/london/product-keynote
 
 TRY IT WITH YOUR TEAM
 
@@ -446,10 +433,10 @@ Request the exact exchange, the topic left open and a neutral follow-up. Allow �
 Check whether the interviewer returned to that topic later. Keep one anonymized coaching example only if the reviewer agrees.
 
 Review missed interview follow-ups
-Start in Ashby AI with permission to create a personal agent. Use the sample text below to test the instructions. This walkthrough runs locally.
+Create a personal agent in Ashby AI and test the instructions with the example below.
 
 1. Open your personal agents
-Choose My Agents in Ashby AI. This exercise reviews the interviewer’s follow-up on a sample exchange.
+Choose My Agents in Ashby AI to start building an interview coach.
 
 2. Create a private coach
 Select Add Personal Agent. Start with an example the interviewer can review privately.
@@ -467,7 +454,7 @@ Click Instructions to ask for a quote, a neutral follow-up and any later answer 
 Confirm that the prompt focuses on the interviewer’s technique and allows for missing context. Continue to the trigger settings.
 
 7. Run only when asked
-Keep the mention trigger and create the sample agent. The reviewer chooses each exchange to check.
+Keep the mention trigger and create the agent. The reviewer chooses each exchange to check.
 
 8. Start a coaching review
 Choose Use Agent in a new chat. Start with a short exchange about ownership.
@@ -493,7 +480,7 @@ The first answer said “we.” Later, the speaker said “I owned the rollback 
 Suggested next step — Ask about ownership sooner next time
 The later answer supplies the evidence. A useful earlier question would be “What part of the turnaround did you own?”
 
-Guided exercise · Sample scenario
+Practice scenario
 A candidate says, “We turned the launch around in a week.” The interviewer moves to the next question. What did the panel miss?
 
 1. The rubric asks for an example of personal ownership. The answer describes a team outcome.
@@ -517,10 +504,9 @@ Feedback forms and interviews — https://docs.ashbyhq.com/feedback-forms-and-in
 
 https://sinisterace.github.io/community-exchange/solution/panel-calibration/
 PANEL CALIBRATION MAP
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW ACCURX APPROACHED IT
-Ashby One London 2026
 A talent partner at Accurx compared pass rates on a values panel and used a gap to start a calibration discussion. The gap gave the panel a reason to revisit its expectations together.
 Data as Healthy Friction
 https://www.ashbyhq.com/ashby-one/2026/london/data-as-healthy-friction
@@ -539,10 +525,10 @@ Compare only the same stage and similar jobs. Show denominators and suppress sma
 Look for uneven assignment patterns, interviewer training rounds or differences in role level before interpreting a gap.
 
 [ ] 3. Calibrate privately
-Have the panel annotate a fictional response independently. Agree on what earns each rating and review the rubric again after another cycle.
+Have each panelist mark up the same practice response. Agree on what earns each rating and review the rubric again after another cycle.
 
 Compare interview ratings fairly
-Use the public report examples to learn what to inspect. Each chart has its own sample data. In your workspace, match the role, stage and dates before comparing reports. Keep individual comparisons private.
+Match the role, stage and date range before you compare two reports. Keep individual comparisons private.
 
 1. Open interview feedback
 Choose Interviews & Feedback on a job. Start with a single interview type so a change in the mix of interviews cannot explain the whole gap.
@@ -575,12 +561,12 @@ One panelist passed 14 of 20 interviews and another passed 8 of 20. Most senior 
 Suggested next step — Compare similar jobs and levels
 A 30-point gap deserves investigation. Different assignments can change the rate even when interviewers apply the same rubric.
 
-Guided exercise · Sample scenario
+Practice scenario
 Two interviewers on a values panel passed 14 of 20 and 8 of 20 interviews. What would you check before changing the rubric?
 
 1. Both groups used the same rubric and interview stage. The gap is 30 percentage points.
 2. One interviewer handled most of the senior roles. Compare like-for-like assignments before interpreting the gap.
-3. Give both panelists the same fictional answer and ask each to underline the words that support their assessment.
+3. Give both panelists the same practice answer and ask each to underline the words that support their assessment.
 
 Agree on one example of adequate evidence. Revisit the gap after the next comparable set of interviews.
 
@@ -601,10 +587,9 @@ Feedback forms and interviews — https://docs.ashbyhq.com/feedback-forms-and-in
 
 https://sinisterace.github.io/community-exchange/solution/outreach-signals/
 OUTREACH TIMING SIGNALS
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW ATTIO APPROACHED IT
-Ashby One London 2026
 Attio’s recruiters picked up on a change in leadership at a company they were already following. An agent connected the news to their outreach plans. A recruiter still decided whether to get in touch.
 Mapping Talent Intelligence
 https://www.ashbyhq.com/ashby-one/2026/london/mapping-talent-intelligence
@@ -626,7 +611,7 @@ Record the organization, public evidence, date and reason to check back. Discard
 Have a recruiter check relevance and contact preferences. Write any message from independently verified context.
 
 Review an outreach signal
-Start in Ashby AI with permission to create a personal agent. Use the sample text below to test the instructions. This walkthrough runs locally.
+Create a personal agent in Ashby AI and test the instructions with the example below.
 
 1. Open My Agents
 In Ashby AI, choose My Agents. Create a personal agent that flags changes for a recruiter to verify.
@@ -641,7 +626,7 @@ Click the description field to ask for a check on company news, public evidence 
 Choose Generate draft. Check the suggested instructions carefully before using them with any notes.
 
 5. Review the instructions
-Check that the example requires evidence, respects a contact pause and never sends a message. Choose Continue.
+Check that the agent verifies the news and respects requests to pause contact. Choose Continue.
 
 6. Keep the recruiter in control
 Leave the schedule off and keep the mention trigger. Select Create Agent to try a single signal.
@@ -653,9 +638,9 @@ In a new chat, choose Use Agent. The next example is a company announcement with
 Select Outreach signals to attach the review instructions to the chat.
 
 9. Test the contact pause
-Click send to inspect the sample. Does a leadership change override a request to wait?
+Click Send to review the announcement. Does a leadership change override a request to wait?
 
-Verify the event publicly and check the contact preference. A reminder to review a signal does not authorize outreach.
+Verify the event publicly and check the contact preference. Wait until the requested date before reaching out.
 
 Sample instructions
 Extract a company event and identify what still needs verification. Separate public evidence from private comments. Check any contact pause. Suggest a date to review the signal. Never draft or send outreach.
@@ -670,7 +655,7 @@ The company confirmed a leadership change. The contact asked for a pause until n
 Suggested next step — Set a reminder for next quarter
 The news gives a reason to review the account. Recheck the role and contact preference when the pause ends.
 
-Guided exercise · Sample scenario
+Practice scenario
 A recruiter hears about a leadership change at a company the sourcing team follows. Is it time to reach out?
 
 1. An internal note mentions a possible change. Keep it out of outreach while you look for a public announcement.
@@ -693,10 +678,9 @@ Agent use cases — https://docs.ashbyhq.com/ashby-agents-use-case-library
 
 https://sinisterace.github.io/community-exchange/solution/hiring-delay-investigation/
 HIRING DELAY INVESTIGATION
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW CAMUNDA APPROACHED IT
-Ashby One London 2026
 Camunda investigated a slowdown in sales hiring. The team found capacity constraints and out-of-order stage moves, then traced a key delay to disagreement between a manager and an executive over the hiring profile.
 When Scheduling Data Leads Somewhere Unexpected
 https://www.ashbyhq.com/ashby-one/2026/london/when-scheduling-data-leads-somewhere-unexpected
@@ -718,7 +702,7 @@ Compare calendar availability with the real panel roster. Ask the coordinator wh
 Invite everyone who can block a decision to intake. Agree on criteria and document who makes the final call.
 
 Trace a hiring delay through scheduling
-Use the public report examples to learn what to inspect. Each chart has its own sample data. In your workspace, match the role, stage and dates before comparing reports. This exercise uses advanced scheduling reports.
+Open the advanced scheduling reports. Match the role, stage and date range before you compare two reports.
 
 1. Start with a weekly view
 In Scheduling Turnaround Times, check the weekly grouping. This report measures the wait from entering a stage to booking an interview.
@@ -748,7 +732,7 @@ Feedback took two days, then the decision took ten more. Calendars had space. Wh
 Suggested next step — Who can approve the role level?
 The delay came after the panel. Check whether an approver reopened the role criteria.
 
-Guided exercise · Sample scenario
+Practice scenario
 A sales hire waited twelve days between the panel and the final decision. Where did the time go?
 
 1. The panel completed feedback in two days. Another ten days passed before a decision appeared.
@@ -772,10 +756,9 @@ Stage history and pass-through rates — https://docs.ashbyhq.com/how-does-editi
 
 https://sinisterace.github.io/community-exchange/solution/change-champions/
 A THREE-GROUP ROLLOUT PLAN
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW MONDAY.COM APPROACHED IT
-Ashby One London 2026
 monday.com brought a trusted group into evaluation, involved local design partners in real hiring scenarios and equipped champions to support peers after launch.
 Process Design with People at Its Heart
 https://www.ashbyhq.com/ashby-one/2026/london/process-design-with-people-at-its-heart
@@ -797,7 +780,7 @@ Ask local operators to open a sample job and walk through its interview plan. Ca
 Assign a local contact and escalation route. Brief champions before changes and bring recurring questions into training.
 
 Pilot a shared interview plan
-Start with a pilot job using a custom interview plan and a published shared plan. Review stage history and permissions before changing a real job. This exercise stops before applying a change.
+Choose a job with a custom interview plan. Compare its stage history with a published shared plan before switching.
 
 1. Start with a pilot job
 For this pilot, a product management job has its own plan. Choose Switch to Shared Plan to see how the existing stages would carry over.
@@ -827,7 +810,7 @@ A regional team needs an extra approval. Who should test the exception before th
 Suggested next step — Ask local design partners to test it on a pilot job
 A local pilot can reveal whether the exception needs a separate path. Champions can then show managers when to use it.
 
-Guided exercise · Sample scenario
+Practice scenario
 A shared interview plan works at headquarters. A team in a new region needs an extra approval. Who handles each part of the rollout?
 
 1. A small pilot group maps the common handoff and tests whether a manager can approve a sample role unaided.
@@ -851,10 +834,9 @@ Interview plans and scheduling — https://docs.ashbyhq.com/interviews-and-sched
 
 https://sinisterace.github.io/community-exchange/solution/stalled-stage-report/
 STALLED STAGE REPORT
-Ashby Community Exchange · Independent, unofficial concept
+Ashby Community Exchange
 
 HOW ACCURX APPROACHED IT
-Ashby One London 2026
 Accurx brought time in stage, scorecard deadlines and withdrawals to leadership when a stage stalled. The team also gave its people executive direct access to filter hiring reports.
 Data as Healthy Friction
 https://www.ashbyhq.com/ashby-one/2026/london/data-as-healthy-friction
@@ -876,7 +858,7 @@ Review overdue scorecards and withdrawal timing side by side. Read the reasons b
 Agree on a backup reviewer or protected debrief time. Name an owner and check the same measures next week.
 
 Investigate missing feedback
-Use the public report examples to learn what to inspect. Each chart has its own sample data. In your workspace, match the role, stage and dates before comparing reports.
+Match the role, stage and date range before you compare two reports.
 
 1. Find a stage to investigate
 Start with Time in Process on a job dashboard. Inspect the panel’s 12-day median. Separate time spent scheduling from the wait for written feedback.
@@ -909,7 +891,7 @@ Four scorecards were late. Two people withdrew, one before a deadline passed. Wh
 Suggested next step — The timeline warrants a closer look
 One withdrawal preceded the deadline. Verify reasons individually and test an earlier debrief.
 
-Guided exercise · Sample scenario
+Practice scenario
 A hiring manager wants to know whether waiting for feedback is costing the team candidates. What can you establish?
 
 1. For the same role and stage, the median wait rose from three days to six.
