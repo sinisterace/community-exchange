@@ -1,6 +1,6 @@
 HIRING DELAY INVESTIGATION
 Ashby Community Exchange
-Camunda · Process automation
+Camunda · Automation
 
 HOW CAMUNDA APPROACHED IT
 Camunda investigated a slowdown in sales hiring. The team found capacity constraints and out-of-order stage moves, then traced a key delay to disagreement between a manager and an executive over the hiring profile.

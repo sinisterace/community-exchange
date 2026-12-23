@@ -3,7 +3,7 @@ Ashby Community Exchange
 Kit · Email marketing
 
 HOW KIT APPROACHED IT
-Kit’s recruiter built a shared dashboard and used a repeatable cycle of identifying a problem, checking data, testing a change and measuring the effect. Stage times, sources and panel workload informed different experiments.
+Kit’s recruiter built a shared dashboard in Ashby. By comparing hires and quality of hire across sources, the team could decide where to focus its recruiting time.
 Using Data to Influence as a Solo TA Leader
 https://www.ashbyhq.com/ashby-one/2026/san-francisco/using-data-to-influence-as-a-solo-ta-leader
 
@@ -27,7 +27,7 @@ Choose where to spend recruiting time
 Match the role, stage and date range before you compare two reports.
 
 1. Check where applicants come from
-Open Source Details on the job dashboard. Kit’s weekly review asks which channels deserve more recruiting time.
+Open Source Details on the job dashboard. Which channels deserve more recruiting time?
 
 2. Check the missing data
 Select Unspecified. Nearly half of these qualified candidates have no source type. Check attribution before giving one channel more budget.
