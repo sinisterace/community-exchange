@@ -1,5 +1,6 @@
 MISSED FOLLOW-UP REVIEW
 Ashby Community Exchange
+SEON · Fraud prevention
 
 HOW SEON APPROACHED IT
 SEON uses agents to review interview transcripts. They look for inconsistencies between interviewers, flag risky questions and spot moments when a follow-up could have uncovered more detail.

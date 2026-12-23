@@ -6,40 +6,40 @@ See why Lovable moved a coding interview earlier, or build an interview feedback
 
 [Browse all guides](https://sinisterace.github.io/community-exchange/guides/)
 
-- [Lovable — Hiring funnel dashboard](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/) Lovable moved a coding interview earlier. What would that change in your funnel?
-- [Supabase — Interview calibration agent](https://sinisterace.github.io/community-exchange/solution/interview-calibration/) Compare three interview notes and spot which judgments need more evidence.
-- [Legora — Hiring workflows for hypergrowth](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/) Choose which parts of a hiring plan to keep when you open a role in a new market.
-- [Kit — Flow, Focus, Friction](https://sinisterace.github.io/community-exchange/solution/flow-focus-friction/) Turn time in stage, source quality and interviewer load into a weekly decision.
-- [SEON — Missed follow-up review](https://sinisterace.github.io/community-exchange/solution/interviewer-coaching/) Find missed opportunities to ask a more useful follow-up in interviews.
-- [Accurx — Panel calibration map](https://sinisterace.github.io/community-exchange/solution/panel-calibration/) Use differences in pass rates to start a conversation about the interview bar.
-- [Attio — Outreach timing signals](https://sinisterace.github.io/community-exchange/solution/outreach-signals/) Turn context from recruiting conversations into a reason to revisit outreach.
-- [Camunda — Hiring delay investigation](https://sinisterace.github.io/community-exchange/solution/hiring-delay-investigation/) Trace slow hiring back to panel availability, stage order or decision ownership.
-- [monday.com — A three-group rollout plan](https://sinisterace.github.io/community-exchange/solution/change-champions/) Give pilot teams, design partners and local champions a concrete role in adoption.
-- [Accurx — Stalled stage report](https://sinisterace.github.io/community-exchange/solution/stalled-stage-report/) Bring overdue feedback and withdrawals into the same hiring manager discussion.
+- [Lovable · AI app development — Hiring funnel dashboard](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/) Lovable moved a coding interview earlier. What would that change in your funnel?
+- [Supabase · Developer tools — Interview calibration agent](https://sinisterace.github.io/community-exchange/solution/interview-calibration/) Compare three interview notes and spot which judgments need more evidence.
+- [Legora · Legal tech — Hiring workflows for hypergrowth](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/) Choose which parts of a hiring plan to keep when you open a role in a new market.
+- [Kit · Email marketing — Flow, Focus, Friction](https://sinisterace.github.io/community-exchange/solution/flow-focus-friction/) Turn time in stage, source quality and interviewer load into a weekly decision.
+- [SEON · Fraud prevention — Missed follow-up review](https://sinisterace.github.io/community-exchange/solution/interviewer-coaching/) Find missed opportunities to ask a more useful follow-up in interviews.
+- [Accurx · Health tech — Panel calibration map](https://sinisterace.github.io/community-exchange/solution/panel-calibration/) Use differences in pass rates to start a conversation about the interview bar.
+- [Attio · CRM software — Outreach timing signals](https://sinisterace.github.io/community-exchange/solution/outreach-signals/) Turn context from recruiting conversations into a reason to revisit outreach.
+- [Camunda · Process automation — Hiring delay investigation](https://sinisterace.github.io/community-exchange/solution/hiring-delay-investigation/) Trace slow hiring back to panel availability, stage order or decision ownership.
+- [monday.com · Work management — A three-group rollout plan](https://sinisterace.github.io/community-exchange/solution/change-champions/) Give pilot teams, design partners and local champions a concrete role in adoption.
+- [Accurx · Health tech — Stalled stage report](https://sinisterace.github.io/community-exchange/solution/stalled-stage-report/) Bring overdue feedback and withdrawals into the same hiring manager discussion.
 
 ## Interactive walkthroughs
 
 ### Find hiring delays
 
-- [Lovable — Hiring funnel dashboard](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/walkthrough/) See where candidates drop out. Lovable moved a coding interview earlier after reviewing pass-through rates. Build a report to see which stage you’d investigate first.
-- [Camunda — Scheduling delays](https://sinisterace.github.io/community-exchange/solution/hiring-delay-investigation/walkthrough/) Pinpoint scheduling delays. Camunda investigated slow sales hiring. Separate the wait to book, the wait to meet and the wait for a decision.
-- [Accurx — Overdue feedback](https://sinisterace.github.io/community-exchange/solution/stalled-stage-report/walkthrough/) Catch overdue feedback. Accurx took delays to leadership. Check outstanding scorecards against deadlines and recorded withdrawal reasons.
+- [Lovable · AI app development — Hiring funnel dashboard](https://sinisterace.github.io/community-exchange/solution/hiring-funnel/walkthrough/) See where candidates drop out. Lovable moved a coding interview earlier after reviewing pass-through rates. Build a report to see which stage you’d investigate first.
+- [Camunda · Process automation — Scheduling delays](https://sinisterace.github.io/community-exchange/solution/hiring-delay-investigation/walkthrough/) Pinpoint scheduling delays. Camunda investigated slow sales hiring. Separate the wait to book, the wait to meet and the wait for a decision.
+- [Accurx · Health tech — Overdue feedback](https://sinisterace.github.io/community-exchange/solution/stalled-stage-report/walkthrough/) Catch overdue feedback. Accurx took delays to leadership. Check outstanding scorecards against deadlines and recorded withdrawal reasons.
 
 ### Improve interviews
 
-- [Supabase — Interview calibration agent](https://sinisterace.github.io/community-exchange/solution/interview-calibration/walkthrough/) Flag ratings that lack evidence. Supabase designed an agent for bar raiser interviews. Build a personal agent that checks whether the notes support an interviewer’s conclusion.
-- [SEON — Missed follow-up questions](https://sinisterace.github.io/community-exchange/solution/interviewer-coaching/walkthrough/) Spot missed follow-up questions. SEON reviews interview transcripts for missed questions. Build a coach that checks later answers before giving advice.
-- [Accurx — Panel ratings](https://sinisterace.github.io/community-exchange/solution/panel-calibration/walkthrough/) Compare interviewers’ ratings. Accurx used a gap in pass rates to open a discussion. Check how stage, sample size and assignment mix affect the comparison.
+- [Supabase · Developer tools — Interview calibration agent](https://sinisterace.github.io/community-exchange/solution/interview-calibration/walkthrough/) Flag ratings that lack evidence. Supabase designed an agent for bar raiser interviews. Build a personal agent that checks whether the notes support an interviewer’s conclusion.
+- [SEON · Fraud prevention — Missed follow-up questions](https://sinisterace.github.io/community-exchange/solution/interviewer-coaching/walkthrough/) Spot missed follow-up questions. SEON reviews interview transcripts for missed questions. Build a coach that checks later answers before giving advice.
+- [Accurx · Health tech — Panel ratings](https://sinisterace.github.io/community-exchange/solution/panel-calibration/walkthrough/) Compare interviewers’ ratings. Accurx used a gap in pass rates to open a discussion. Check how stage, sample size and assignment mix affect the comparison.
 
 ### Scale your hiring
 
-- [Legora — Global job templates](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/walkthrough/) Open a role in a new country. Legora standardized recurring roles across markets. Set up a Frontend Engineer job for Singapore and keep the interview stages consistent.
-- [monday.com — Shared interview plans](https://sinisterace.github.io/community-exchange/solution/change-champions/walkthrough/) Standardize interview stages. monday.com tested changes with local teams. Find a stage that needs a decision before the team switches plans.
+- [Legora · Legal tech — Global job templates](https://sinisterace.github.io/community-exchange/solution/scaling-hiring/walkthrough/) Open a role in a new country. Legora standardized recurring roles across markets. Set up a Frontend Engineer job for Singapore and keep the interview stages consistent.
+- [monday.com · Work management — Shared interview plans](https://sinisterace.github.io/community-exchange/solution/change-champions/walkthrough/) Standardize interview stages. monday.com tested changes with local teams. Find a stage that needs a decision before the team switches plans.
 
 ### Focus your sourcing
 
-- [Attio — Outreach timing](https://sinisterace.github.io/community-exchange/solution/outreach-signals/walkthrough/) Decide when to reach out again. Attio used a company change to revisit outreach. Test an agent that flags a signal and respects a pause in contact.
-- [Kit — Sourcing channel quality](https://sinisterace.github.io/community-exchange/solution/flow-focus-friction/walkthrough/) Compare candidate sources. Kit ran a weekly dashboard review. Check which sources deliver qualified applicants and whether the panel can keep up.
+- [Attio · CRM software — Outreach timing](https://sinisterace.github.io/community-exchange/solution/outreach-signals/walkthrough/) Decide when to reach out again. Attio used a company change to revisit outreach. Test an agent that flags a signal and respects a pause in contact.
+- [Kit · Email marketing — Sourcing channel quality](https://sinisterace.github.io/community-exchange/solution/flow-focus-friction/walkthrough/) Compare candidate sources. Kit ran a weekly dashboard review. Check which sources deliver qualified applicants and whether the panel can keep up.
 
 
 ## Collections

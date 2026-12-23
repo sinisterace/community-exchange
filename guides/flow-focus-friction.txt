@@ -1,5 +1,6 @@
 FLOW, FOCUS, FRICTION
 Ashby Community Exchange
+Kit · Email marketing
 
 HOW KIT APPROACHED IT
 Kit’s recruiter built a shared dashboard and used a repeatable cycle of identifying a problem, checking data, testing a change and measuring the effect. Stage times, sources and panel workload informed different experiments.

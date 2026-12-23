@@ -1,5 +1,6 @@
 INTERVIEW CALIBRATION AGENT
 Ashby Community Exchange
+Supabase · Developer tools
 
 HOW SUPABASE APPROACHED IT
 Supabase designed an agent to evaluate bar raiser interviews. You can apply the same idea by asking which parts of the interviewer’s notes support their recommendation.
